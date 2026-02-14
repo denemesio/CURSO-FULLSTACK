@@ -1,0 +1,532 @@
+Historia y evolución de .NET
+Hagamos un repaso de cómo surgió .NET:
+
+Ocultar
+
+2002
+Lanzamiento de .NET
+.NET fue lanzado por primera vez por Microsoft en 2002, con el objetivo de proporcionar una plataforma de desarrollo consistente que pudiera soportar la rápida creación de aplicaciones en una variedad de lenguajes de programación.
+
+2016
+.NET Core
+Originalmente, .NET Framework era el único componente de la familia .NET, diseñado para Windows.
+
+Sin embargo, con el tiempo, la necesidad de una plataforma más modular y de código abierto llevó al desarrollo de .NET Core, lanzado en 2016, que permitió el desarrollo multiplataforma en Windows, Linux y macOS.
+
+2020
+.NET 5
+La evolución continuó con la introducción de .NET 5 en 2020, un esfuerzo por unificar las distintas ramas de .NET (Framework, Core, Xamarin) en una sola plataforma que pudiera utilizarse para todo tipo de desarrollo de software, eliminando la división entre las versiones de .NET y simplificando la elección de la tecnología para los desarrolladores.
+
+
+
+C# es un lenguaje de programación moderno, orientado a objetos y tipo seguro desarrollado por Microsoft. Forma la columna vertebral del desarrollo en la plataforma .NET, permitiendo a los desarrolladores construir una amplia gama de aplicaciones altamente eficientes y robustas, desde sistemas de software empresarial hasta aplicaciones móviles y juegos.  Este módulo ofrece una visión general de C#, destacando su relevancia y aplicabilidad en el mundo del desarrollo de software, preparando el escenario para exploraciones más profundas de su sintaxis, paradigmas de programación y usos en módulos subsiguientes. Origen y evolución de C#: C# fue introducido por Microsoft en 2000 como parte de su iniciativa .NET. Diseñado por Anders Hejlsberg y su equipo, C# fue concebido para combinar la potencia y flexibilidad de C++ con la simplicidad de Visual Basic.  A lo largo de los años, C# ha evolucionado significativamente, con mejoras continuas que han agregado nuevas características, como LINQ (Language Integrated Query), async/await para programación asíncrona, y más recientemente, mejoras en la seguridad del tipo y la gestión de la memoria. Esta evolución ha mantenido a C# relevante y poderoso frente a los desafíos emergentes y las tendencias en el desarrollo de software.
+
+
+
+Pasos para la configuración del entorno de desarrollo Para configurar un entorno de desarrollo para trabajar con C# y .NET, sigue estos pasos detallados. Este proceso te preparará para comenzar a escribir y ejecutar aplicaciones en C#. 1. Instalar el .NET SDK El SDK de .NET contiene las herramientas necesarias para desarrollar aplicaciones con C# y .NET. • Visita la página oficial https://dotnet.microsoft.com/download. de .NET: Ve a 12 • Descarga el SDK: Selecciona la versión adecuada del SDK para tu sistema operativo y sigue las instrucciones de instalación. 2. Elegir e instalar un IDE o editor de código Dependiendo de tus preferencias y necesidades, elige entre Visual Studio, Visual Studio Code o Rider. • Entorno de desarrollo: o Visual Studio (Recomendado para usuarios de Windows y Mac) Descargar Visual Studio: Visita https://visualstudio.microsoft.com/downloads/ y elige la edición que prefieras.  La versión Community es gratuita para estudiantes y desarrolladores individuales. Instalación: Durante el proceso de instalación, selecciona el desarrollo de .NET o el desarrollo de aplicaciones de escritorio con .NET para asegurarte de que se instalen las cargas de trabajo y componentes necesarios para C#. • Editor de código o Visual Studio Code (Multiplataforma) Descargar Visual Studio Code: a https://code.visualstudio.com/ y descarga la versión para tu Ve sistema operativo. Una vez instalado, instala la Extensión de C# para Visual Studio Code:  ▪ Abre Visual Studio Code, ve al Marketplace de Extensiones, busca la extensión C# de Microsoft y haz clic en instalar. o Rider (Multiplataforma) Descargar Rider: https://www.jetbrains.com/rider/download/ Visita y descarga la versión para tu sistema operativo. Instalación: Sigue el proceso de instalación. Rider incluye soporte para C# y .NET por defecto. 13 3. Configuración de la herramienta Asegúrate de que tu IDE esté configurado para trabajar con proyectos de C# y .NET. Si elegiste Visual Studio Code, asegúrate de que la extensión de C# esté habilitada. 4. Crear un proyecto C# simple • Usando Visual Studio: o Inicia Visual Studio y selecciona Crear un nuevo proyecto. o Elige la plantilla de aplicación de consola de C# (.NET Core o .NET 5/6+ según tu instalación) y haz clic en Siguiente. o Configura tu proyecto: Asigna un nombre y ubicación para tu proyecto y haz clic en Crear. o Escribe tu primer programa en C#, como un "Hola Mundo". o Ejecuta el programa usando el botón de ejecución o presionando F5. • Usando Visual Studio Code o Rider: o Abre tu editor y abre una terminal o consola integrada. o Crea un nuevo directorio para tu proyecto y navega dentro de él. o Ejecuta dotnet new console para crear un nuevo proyecto de consola. o Abre la carpeta del proyecto en tu editor si no se abre automáticamente. o Modifica el archivo Program.cs para escribir tu primer programa en C#. o Ejecuta el programa con el comando dotnet run en la terminal. 5. Explorar y experimentar Ahora que tienes tu entorno de desarrollo configurado y tu primer programa en funcionamiento, explora las características del IDE, experimenta con el código C# y familiarízate con la estructura del proyecto y las herramientas de desarrollo. Siguiendo estos pasos, habrás establecido un entorno de desarrollo funcional para C# y .NET, listo para comenzar a construir aplicaciones más complejas y explorar las capacidades avanzadas de estos poderosos herramientas de desarrollo.
+
+Entornos de desarrollo y editores de código Un Entorno de Desarrollo Integrado (IDE) y un editor de código no son lo mismo, aunque ambos son herramientas fundamentales en el desarrollo de software. La diferencia principal radica en la gama de funcionalidades que cada uno ofrece. Editor de código Un editor de código es una herramienta más simple diseñada principalmente para escribir y editar código fuente. Los editores de código son generalmente ligeros, rápidos y altamente personalizables, con funciones que facilitan la escritura de código, como resaltado de sintaxis, autocompletado básico y, a veces, la capacidad de manejar múltiples archivos o proyectos de pequeña escala. Ejemplos populares de editores de código incluyen: • Visual Studio Code: Aunque es un editor de código, su extensa gama de extensiones le permite acercarse a las funcionalidades de un IDE. • Sublime Text • Atom Estos editores pueden ser extendidos con plugins para incluir características adicionales, pero por defecto, no incluyen un conjunto completo de herramientas de desarrollo integradas como lo hacen los IDEs. Entorno de desarrollo o IDE Un IDE, por otro lado, es una suite de desarrollo de software que combina un amplio rango de herramientas de desarrollo en un solo producto, facilitando a los desarrolladores la creación, prueba, y depuración de sus programas. Además del editor de código, un IDE típicamente incluye, pero no se limita a, un compilador y/o intérprete, un depurador, gestión de proyectos y versiones, y a menudo herramientas específicas del lenguaje o del framework. Los IDEs están diseñados para maximizar la productividad del desarrollador ofreciendo integraciones estrechas entre sus diversas herramientas, automatizando tareas de desarrollo comunes y complejas, y proporcionando una experiencia de desarrollo cohesiva.
+
+
+
+Ejemplos de IDEs incluyen: • Visual Studio: Para desarrollo .NET y C++ • IntelliJ IDEA: Para desarrollo Java • Eclipse: Para Java y otros lenguajes • PyCharm: Específico para Python Comparación y elección La elección entre un editor de código y un IDE depende de las necesidades específicas del proyecto, las preferencias personales y el entorno de desarrollo. Por ejemplo, para proyectos más pequeños, rápidos o cuando se utiliza una combinación diversa de tecnologías ligeras, un editor de código puede ser más adecuado debido a su simplicidad y flexibilidad. Para proyectos más grandes, complejos o cuando se necesita una integración profunda con un lenguaje de programación o framework específico, un IDE puede ser más beneficioso debido a su conjunto integrado de herramientas y funcionalidades de automatización. 16 Conclusión Al adentrarnos en el mundo del desarrollo de software con C# y .NET, es crucial reconocer la importancia de un entorno de desarrollo bien configurado, ya sea a través de un IDE como Visual Studio o un editor de código como Rider, y la aplicación efectiva de los principios de la Programación Orientada a Objetos (POO). Estos fundamentos no solo establecen una base sólida para construir aplicaciones robustas y escalables, sino que también fomentan buenas prácticas que mejoran la mantenibilidad y la calidad del código. Al seguir las buenas prácticas de POO y familiarizarse con las herramientas de desarrollo adecuadas, los estudiantes y desarrolladores pueden mejorar significativamente su eficiencia y eficacia en la creación de soluciones de software. La elección entre Visual Studio, Rider u otros IDEs dependerá de las preferencias personales, los requisitos del proyecto y el entorno de desarrollo, pero lo más importante es la comprensión profunda de C# y .NET que estas herramientas facilitan.
+
+
+Tipos de datos: datos primitivos
+Los datos en C# son primitivos o de referencia y su correcta comprensión permite la eficaz manipulación de información.
+
+Tipos de datos primitivosConversión de tipos de datos primitivos
+Los datos primitivos, también conocidos como tipos de valor, son los bloques de construcción básicos de los datos en C#. Se caracterizan por almacenar directamente sus valores en la memoria.
+
+Enteros (int, byte, short, long): se utilizan para representar números sin decimales. Varían en tamaño y rango, desde byte (8 bits) hasta long (64 bits).
+Por ejemplo, int edad = 30; declara una variable entera llamada edad con un valor de 30.
+
+Punto flotante (float, double, decimal): para números con decimales, C# ofrece varios tipos, siendo double el más común. float es menos preciso, pero utiliza menos memoria, mientras que decimal es muy preciso y se utiliza en cálculos financieros.
+Ejemplo: double precio = 19.99;.
+
+Carácter (char): representa un único carácter Unicode y se declara con comillas simples.
+Por ejemplo, char letraInicial = 'A';.
+
+Booleano (bool): representa valores verdaderos o falsos, usando las palabras clave true o false.
+Son fundamentales para las estructuras de control y las decisiones lógicas en el código. Ejemplo: bool estaEncendido = true;.
+
+Otros tipos
+sbyte y ushort: variantes de byte y short que ofrecen rangos diferentes.
+ulong: versión sin signo de long.
+structs: tipos de valor definidos por el usuario que pueden contener varios datos y métodos relacionados.
+
+Tipos de datos primitivosConversión de tipos de datos primitivos
+La conversión entre diferentes tipos de datos primitivos es una operación común en C#. Puede ser:
+
+Implícita: cuando no hay riesgo de pérdida de datos, C# permite la conversión automática. Por ejemplo, convertir un int a un double.
+Explícita (Casting): requerida cuando existe el riesgo de pérdida de datos o precisión. Se realiza mediante el uso de paréntesis antes del tipo al que se desea convertir.
+
+
+Tipos de datos primitivosConversión de tipos de datos primitivos
+La conversión entre diferentes tipos de datos primitivos es una operación común en C#. Puede ser:
+
+Implícita: cuando no hay riesgo de pérdida de datos, C# permite la conversión automática. Por ejemplo, convertir un int a un double.
+Explícita (Casting): requerida cuando existe el riesgo de pérdida de datos o precisión. Se realiza mediante el uso de paréntesis antes del tipo al que se desea convertir.
+
+
+Almacenamiento en el montón (Heap)Referencia compartidaRecolector de basura
+Cuando asignas una variable de tipo de referencia a otra, ambas variables apuntarán al mismo objeto en memoria.
+
+Si modificas el objeto a través de una de las variables, el cambio será visible a través de todas las variables que apunten a ese objeto.
+
+Almacenamiento en el montón (Heap)Referencia compartidaRecolector de basura
+C# automatiza la gestión de memoria para los tipos de referencia mediante el recolector de basura, que elimina los objetos que ya no son accesibles en tu código, ayudando a prevenir fugas de memoria.
+
+¿Cuáles son los tipos principales de datos de referencia?
+
+
+Clases: las clases son plantillas para crear objetos. Las clases son quizás el ejemplo más común de tipos de referencia. Definen la estructura y el comportamiento de los objetos que creas en tu código.
+Ejemplo: string nombre = "Alice";
+
+Arreglos: permiten almacenar múltiples valores del mismo tipo.
+Ejemplo: int[] numeros = {1, 2, 3};
+
+Interfaces: definen un contrato que las clases pueden implementar.
+Delegados: referencias a métodos que pueden ser usadas para definir operaciones callback o eventos.
+Colecciones: proporcionan estructuras para almacenar conjuntos de datos, como List<T>, Dictionary<TKey, TValue>, y más.
+Tipos anónimos: permiten crear objetos sin definir previamente una clase, útiles para estructuras de datos temporales.
+Tuplas: facilitan la agrupación de múltiples elementos de datos en una sola unidad.
+
+intaxis básica de un programa en C#: Cada programa en C# está construido alrededor de una estructura estándar que incluye algunas piezas clave.  Vamos a explorar estas piezas a través de un simple programa de "Hola Mundo": 1 Los elementos de esta estructura son los siguientes: • Declaraciones using: Imagina que estamos escribiendo una receta para preparar un plato simple. Esto es como decir: "Voy a necesitar herramientas y utensilios de cocina básicos para preparar este plato". En nuestro código, significa que vamos a usar herramientas básicas que vienen con C#,
+using System;
+namespace PrimerPrograma
+{
+class Program
+{
+static void Main(string[] args)
+{
+Console.WriteLine(“Hola Mundo!”);
+}
+}
+}
+
+• Espacios de nombres (namespace): Piensa en esto como el nombre de tu receta o libro de cocina. Agrupa todas tus recetas (o en nuestro caso, el código) bajo un mismo título para mantener todo organizado. Así, si tienes muchas recetas, puedes encontrar fácilmente la que necesitas. namespace PrimerPrograma agrupa nuestro código en un contenedor llamado PrimerPrograma. Esto es útil para organizar el código y evitar conflictos si otros fragmentos de código tienen clases con el mismo nombre.
+• La clase Program: Esto es como decir: "Esta es la receta para un plato específico". Una clase en C# es una forma de organizar tu código; en este caso, nuestra "receta" se llama Program. class Program define una clase llamada Program. Piensa en una clase como un plano que describe cómo se ve y comporta algo. En este caso, nuestro "algo" es el programa.
+• El método Main: Aquí es donde comienza la acción, similar a cuando realmente comienzas a cocinar siguiendo los pasos de tu receta. Main es el primer paso que se sigue cuando tu código se ejecuta. Piensa en ello como el "Inicio" de tu receta. static void Main(string[] args) define el punto de entrada de nuestro programa. Cuando el programa se ejecuta, este es el primer método que se llama. Aquí es donde comienza la ejecución del programa.
+• Esta línea es como decir: "Ahora, presenta el plato terminado". ¡En nuestro código, muestra el mensaje “Hola Mundo!" en la pantalla. Es la parte del código que hace algo visible para el usuario, en este caso, imprimir un saludo en la consola Console.WriteLine(¡”Hola Mundo!”); es una instrucción que escribe el texto "Hola Mundo!" en la consola. Console es una clase del espacio de nombres System que proporciona funcionalidades básicas de entrada y salida.
+
+Al aprender a programar, uno de los primeros conceptos con los que te encuentras es el de las variables y los tipos de datos. Piensa en las variables como cajas de almacenamiento que guardan diferentes tipos de cosas. En programación, estas "cosas" son datos, y el tipo de datos determina qué tipo de información puede almacenar esa "caja" (variable). Variables: Una variable en C# es un nombre dado a un área de almacenamiento que nuestros programas pueden manipular. Cada variable tiene un tipo de dato específico, que determina el tamaño y el tipo de información que puede contener. En el contexto de la programación, "crear" una variable generalmente se refiere al proceso de "definirla" o "declararla". Este proceso implica asignarle un nombre a la variable y especificar su tipo de datos, lo que indica al compilador o intérprete que reserve espacio en la memoria para almacenar un valor que corresponda a ese tipo.
+
+efinición (Declaración) de una variable Cuando defines o declaras una variable en C#, básicamente estás haciendo dos cosas: • Especificando el tipo de datos: Esto le dice al compilador qué tipo de datos esperas almacenar en la variable. Podría ser un número entero (int), un número decimal (double), un carácter (char), un valor booleano (bool), una cadena de texto (string), u otros tipos de datos más complejos. • Asignando un nombre: Le das a la variable un identificador único (nombre) que puedes usar para referirte a ella en otras partes de tu código. Ejemplo de declaración de variable en C# 2 En este ejemplo: • int edad; declara una variable llamada edad que almacenará un número entero. • string nombre; declara una variable llamada nombre que almacenará una cadena de texto. • bool esMayorDeEdad; declara una variable llamada esMayorDeEdad que almacenará un valor verdadero o falso.
+int edad;
+string nombre;
+bool esMayorDeEdad;
+
+nicialización de una variable Además de definirla, a menudo también inicializarás una variable en el momento de su declaración, asignándole un valor inicial. Por ejemplo: 3 En estos ejemplos, no solo se declaran las variables edad, nombre, y esMayorDeEdad, sino que también se les asignan los valores 30, "Juan", y true, respectivamente. Tipos de datos  En C#, como en muchos otros lenguajes de programación, los tipos de datos son fundamentales para definir la naturaleza de las variables y cómo se pueden operar. Estos tipos se dividen en dos categorías principales: tipos de valor y tipos de referencia.  Comprender estas categorías y los tipos de datos que contienen es esencial para el manejo efectivo de la información dentro de tus programas.
+int edad = 30;
+string nombre = “Juan”;
+bool esMayorDeEdad = true;
+
+
+
+Datos primitivos (Tipos de valor): Los datos primitivos, también conocidos como tipos de valor, son los bloques de construcción básicos de los datos en C#. Se caracterizan por almacenar directamente sus valores en la memoria.
+Tipos de datos primitivos:
+• Enteros (int, byte, short, long): Utilizados para representar números sin decimales. Varían en tamaño y rango, desde byte (8 bits) hasta long (64 bits).  Por ejemplo, int edad = 30; declara una variable entera llamada edad con un valor de 30.
+• Punto flotante (float, double, decimal): Para números con decimales, C# ofrece varios tipos, siendo double el más común. float es menos preciso, pero utiliza menos memoria, mientras que decimal es muy preciso y se utiliza en cálculos f inancieros.  Ejemplo: double precio = 19.99;.
+• Carácter (char): Representa un único carácter Unicode y se declara con comillas simples.  Por ejemplo, char letraInicial = 'A';.
+• Booleano (bool): Representa valores verdaderos o falsos, usando las palabras clave true o false. Son fundamentales para las estructuras de control y las decisiones lógicas en el código. Ejemplo: bool estaEncendido = true;.
+• Otros tipos: o sbyte y ushort: Variantes de byte y short que ofrecen rangos diferentes. o ulong: Versión sin signo de long. o structs: Tipos de valor definidos por el usuario que pueden contener varios datos y métodos relacionados. 9
+
+Conversión de tipos de datos primitivos: La conversión entre diferentes tipos de datos primitivos es una operación común en C#. Puede ser: • Implícita: Cuando no hay riesgo de pérdida de datos, C# permite la conversión automática. Por ejemplo, convertir un int a un double. 4 • Explícita (Casting): Requerida cuando existe el riesgo de pérdida de datos o precisión. Se realiza mediante el uso de paréntesis antes del tipo al que se desea convertir. 5 Uso de datos primitivos: Los datos primitivos son omnipresentes en la programación C#. Se utilizan para: • Representar valores numéricos en operaciones matemáticas y lógicas. • Controlar el flujo del programa a través de estructuras condicionales y bucles. • Actuar como los tipos de retorno y argumentos de los métodos, facilitando la interfaz de diferentes bloques de código.
+int entero = 100; double doble = entero; // Conversión implícita
+double doble = 99.99; int entero  = (int)doble; // Casting explícito, se pierde la parte decimal
+
+Entender los datos primitivos es esencial para cualquier desarrollador de C#, ya que estos tipos forman la base de la mayoría de las operaciones y estructuras de control en el lenguaje. Su eficiencia y simplicidad los hacen ideales para una amplia gama de aplicaciones, desde la lógica de control hasta las operaciones matemáticas complejas. Datos de referencia Los datos de referencia en C# son un conjunto de tipos que, a diferencia de los tipos de valor que almacenan directamente sus datos, guardan una referencia a la ubicación en memoria donde se encuentra el dato real. Esto significa que cuando trabajas con tipos de referencia, estás manejando direcciones que apuntan a los valores o conjuntos de valores, más que los valores mismos.
+A continuación, profundizamos en los datos de referencia, sus características y los tipos principales.
+
+Características de los datos de referencia:
+• Almacenamiento en el montón (Heap): Los datos de referencia se almacenan en un área de memoria conocida como el montón. Esta área es gestionada por el recolector de basura de C#, que se encarga de liberar la memoria que ya no se utiliza.
+• Referencia compartida: Cuando asignas una variable de tipo de referencia a otra, ambas variables apuntarán al mismo objeto en memoria. Si modificas el objeto a través de una de las variables, el cambio será visible a través de todas las variables que apunten a ese objeto.
+• Recolector de basura: C# automatiza la gestión de memoria para los tipos de referencia mediante el recolector de basura, que elimina los objetos que ya no son accesibles en tu código, ayudando a prevenir fugas de memoria.
+
+Tipos principales de datos de referencia:
+• Clases:  Las clases son plantillas para crear objetos.  Las clases son quizás el ejemplo más común de tipos de referencia. Definen la estructura y el comportamiento de los objetos que creas en tu código Ejemplo: string nombre = "Alice";
+• Arreglos:  Permiten almacenar múltiples valores del mismo tipo.  Ejemplo: int[] numeros = {1, 2, 3};
+• Interfaces:  Definen un contrato que las clases pueden implementar.
+• Delegados:  Referencias a métodos que pueden ser usadas para definir operaciones callback o eventos.
+• Colecciones:  Proporcionan estructuras para almacenar conjuntos de datos, como List<T>, Dictionary<TKey, TValue>, y más.
+• Tipos anónimos:  Permiten crear objetos sin definir previamente una clase, útiles para estructuras de datos temporales.
+• Tuplas:  Facilitan la agrupación de múltiples elementos de datos en una sola unidad.
+
+Consideraciones al trabajar con datos de referencia:
+• Igualdad: La igualdad para los tipos de referencia se basa en la referencia misma, no en el contenido del objeto. Dos variables de tipo de referencia son iguales si apuntan al mismo objeto en memoria.
+• Inicialización: Los tipos de referencia deben ser inicializados antes de su uso. Si intentas utilizar una variable de tipo de referencia que no ha sido inicializada, te encontrarás con una NullReferenceException.
+• Paso por Referencia: Cuando pasas un objeto de tipo de referencia a un método, cualquier modificación al objeto dentro del método afectará al objeto original, ya que ambos apuntan a la misma ubicación en memoria.
+Los datos de referencia en C# son fundamentales para la construcción de aplicaciones complejas y dinámicas. Permiten la creación de estructuras de datos sofisticadas, la implementación de patrones de diseño orientados a objetos y facilitan la gestión de la memoria a través del recolector de basura.
+Comprender cómo funcionan y cómo utilizarlos efectivamente es esencial para cualquier desarrollador de C#.
+
+
+Los operadores en C# son símbolos especiales o palabras clave que se utilizan para realizar operaciones sobre uno o más operandos.
+Son fundamentales para cualquier lenguaje de programación porque permiten manipular datos y variables, realizar cálculos, y controlar el flujo de un programa a través de decisiones lógicas.
+Entender los operadores y cómo usarlos te permitirá escribir expresiones eficientes y lógicas en tus programas. Operadores aritméticos: Estos operadores realizan operaciones matemáticas básicas como sumar, restar, multiplicar y dividir números.
+Los más relevantes son:
+• Suma (+): Suma dos operandos. Ejemplo: int resultado = 5 + 3;
+• Resta (-): Resta el segundo operando del primero. Ejemplo: int diferencia = 10 - 4;
+• Multiplicación (*): Multiplica dos operandos. Ejemplo: int producto = 6 * 7;
+• División (/): Divide el primer operando entre el segundo. Ejemplo: int cociente = 20 / 4;
+• Módulo (%): Obtiene el resto de la división de dos operandos. Ejemplo: int resto = 10 % 3;
+Estos operadores son esenciales para cualquier cálculo en tus programas, desde los más simples hasta los más complejos.
+
+Operadores de asignación: Los operadores de asignación se utilizan para asignar valores a variables. El más simple es el operador de asignación (=), pero hay otros que combinan asignación con operaciones aritméticas.
+• Asignación (=): Asigna el valor de la derecha al operando de la izquierda. Ejemplo: int edad = 30;
+• Asignación compuesta: Incluye operadores como +=, -=, *=, /=, y %=, que realizan una operación aritmética y luego asignan el resultado. Ejemplo: total += 5; suma 5 al valor actual de total.
+
+Operadores de comparación y lógicos:
+Estos operadores se utilizan para comparar dos valores y devolver un valor booleano (true o false), y son cruciales para las estructuras de control como las declaraciones if y los bucles.
+• Igualdad (==): Verifica si dos operandos son iguales. Ejemplo: if (edad == 30).
+• Desigualdad (!=): Verifica si dos operandos no son iguales. Ejemplo: if (edad != 40).
+• Mayor que (>), Menor que (<), Mayor o igual que (>=), Menor o igual que (<=): Comparan dos valores en términos de magnitud. Los operadores lógicos como AND (&&), OR (||), y NOT (!) se utilizan para combinar o invertir condiciones booleanas.
+Son esenciales para construir condiciones complejas en las declaraciones de control de flujo. Los operadores en C# son herramientas poderosas que te permiten realizar operaciones matemáticas, asignar valores a las variables, y tomar decisiones lógicas basadas en comparaciones.
+Dominar su uso es esencial para cualquier programador, ya que forman la base de la lógica en la mayoría de los programas. A medida que avances, te encontrarás utilizando estos operadores de manera intuitiva para construir la lógica de tus aplicaciones.
+
+
+Las estructuras de control de flujo son fundamentales en la programación, ya que permiten que tu programa tome decisiones y ejecute código repetidamente bajo ciertas condiciones. Estas estructuras son los cimientos que permiten la lógica dinámica en tus aplicaciones, haciendo posible que tus programas respondan de manera diferente según los datos de entrada o las condiciones internas.  En este módulo, exploraremos las estructuras de control de flujo esenciales en C#, que te permitirán escribir programas más interactivos y funcionales.
+
+Declaraciones condicionales: Las declaraciones condicionales evalúan una condición y, en base a su resultado, dirigen el flujo del programa hacia diferentes caminos. • if:  La declaración if verifica si una condición es verdadera y, si lo es, ejecuta un bloque de código. Ejemplo:
+
+If (condición)
+{
+// Bloque de código a ejecutar si la condición es verdadera
+}
+
+ Se utilizan para proporcionar rutas alternativas de ejecución cuando la condición if original es falsa.
+ Ejemplo:
+ if (condición)
+ {
+ // Ejecuta si la consicion es verdadera
+ }
+ else if (otraCondicion)
+ {
+ // Ejecuta si esta otraCondicion es verdadera
+ }
+ else
+ {
+ // Ejecuta si todas las otras condiciones son falsas
+ }
+
+• switch:  Proporciona una manera de seleccionar entre múltiples bloques de código para ejecutar, basado en el valor de una variable. Es útil cuando hay varias condiciones que comparar.
+Ejemplo:
+
+switch (variable)
+ {
+ case 1;
+ // Bloque de código para el caso 1
+Break;
+ case 2;
+ // Bloque de código para el caso 2
+ Break;
+default; }
+ // Bloque de código si ninguno de los casos anteriores coincide break;
+Break;
+}
+
+
+ucles: Los bucles permiten repetir un bloque de código múltiples veces hasta que se cumpla una condición específica.
+• for:  Ideal para cuando sabes de antemano cuántas veces necesitas repetir un bloque de código.
+Ejemplo:
+• foreach:  Se utiliza para iterar sobre cada elemento en una colección o array. Ejemplo:
+
+for (int i = 0; i < 10; i++)
+ {
+ // Bloque de código a repetir 10 veces
+ }
+foreach (var item in collection)
+{
+// Bloque de Código a ejecutar por cada elemento incluido en coleccion
+}
+
+ while y do-while:  Ejecutan un bloque de código mientras una condición especificada es verdadera. La diferencia principal es que do-while garantiza que el bloque de código se ejecute al menos una vez.
+ Ejemplo: 11 Uso de break y continue:
+ • break: Se utiliza para salir de un bucle antes de que se cumpla la condición de terminación. Es comúnmente usado dentro de bucles switch o for.
+ • continue: Omite el resto del código en el ciclo actual y pasa a la siguiente iteración del bucle. Es útil para saltarse ciertas condiciones dentro de un bucle.
+
+ while (condición)
+ {
+ // Bloque de código a ejecutar mientras la condición sea verdadera
+ }
+ do
+ {
+ // Bloque de código a ejecutar
+ } while (condición) 21
+
+La capacidad de interactuar con el usuario a través de la entrada y salida de datos es un aspecto fundamental de muchos programas. En C#, esta interacción se puede lograr de manera sencilla mediante el uso de la consola, que permite mostrar mensajes al usuario y recibir información de entrada.
+Comprender cómo implementar estas operaciones básicas de entrada y salida te permitirá crear programas más dinámicos e interactivos.
+
+Uso de Console.WriteLine() y Console.ReadLine(): • Console.WriteLine():
+Es un método que se utiliza para mostrar un mensaje o los resultados de operaciones en la consola.
+Puedes usarlo para proporcionar indicaciones al usuario, mostrar los valores de las variables o los resultados de las operaciones.
+Ejemplo:
+Este código mostrará el mensaje "Hola, ¿cuál es tu nombre?" en la consola.
+• Console.ReadLine():  Se utiliza para leer una línea de texto de la consola. Generalmente, este método se emplea para recibir la entrada del usuario. La ejecución del programa se pausa hasta que el usuario escribe algo y presiona Enter.
+Ejemplo:
+Este código leerá la entrada del usuario y la almacenará en la variable nombre.
+
+Console.WriteLine("Hola, ¿Cuál es tu nombre?”)”
+string nombre = Console.RedLine();
+
+
+Ejemplo práctico Vamos a combinar Console.WriteLine() y Console.ReadLine() para crear una interacción básica con el usuario:
+El ejemplo va a consistir en pedir y mostrar el nombre:
+En este ejemplo, el programa pregunta al usuario su nombre, lee la entrada y luego saluda al usuario por su nombre.
+La entrada y salida básica mediante la consola es una herramienta esencial para la interacción entre el programa y el usuario en C#.
+Dominar Console.WriteLine() y Console.ReadLine() te permitirá comenzar a construir programas que requieren entrada del usuario y proporcionan resultados útiles, marcando el inicio de la creación de aplicaciones más complejas e interactivas.
+
+Console.MriteLine("Hola, ¿cuál es tu nombre?);
+string nombre = Console.ReadLine();
+Console.WriteLine(“Encantado de conocerte, “ + nombre);
+
+
+¿Qué es la programación orientada a objetos o POO?
+Programadores que utilizan POOLa programación orientada a objetos es un paradigma de programación basado en el concepto de "objetos", que pueden contener datos, en forma de campos, a menudo conocidos como atributos; y código, en forma de procedimientos, a menudo conocidos como métodos.
+
+La POO nos permite crear programas que son flexibles, modulares y fáciles de entender y mantener.
+
+Importancia de la POO en el desarrollo de software moderno
+La importancia de la POO en el desarrollo de software moderno se debe a estas características:
+
+Modularidad
+La POO permite dividir un programa en pequeñas piezas manejables llamadas objetos, facilitando así la gestión de proyectos complejos.
+
+Reutilización de código
+A través de la herencia, los objetos pueden heredar características de otros objetos, lo que promueve la reutilización y reduce la redundancia.
+
+Flexibilidad y mantenibilidad
+Los programas orientados a objetos son más fáciles de modificar y mantener, gracias a la encapsulación y abstracción.
+
+Desarrollo colaborativo
+La naturaleza modular de la POO facilita el trabajo en equipo, permitiendo a diferentes desarrolladores trabajar en componentes individuales simultáneamente.
+
+
+¿Cuáles son los principios de la POO?
+El paradigma de la programación orientada a objetos se sustenta en cuatro principios fundamentales que facilitan el diseño de software robusto, mantenible y reutilizable. Estos principios son: encapsulamiento, abstracción, herencia y polimorfismo. Cada uno juega un papel crucial en la forma en que los desarrolladores definen y organizan sus programas en C# y otros lenguajes orientados a objetos.
+
+Vemos cada uno de ellos a continuación:
+
+EncapsulamientoAbstracciónHerenciaPolimorfismo
+El encapsulamiento es el principio por el cual se ocultan los detalles internos de la implementación de una clase y se muestra a los usuarios solo la funcionalidad necesaria.
+
+Esto se logra usando modificadores de acceso en las clases, propiedades y métodos.
+
+Objetivos
+
+Proteger el estado interno de un objeto contra accesos o modificaciones no autorizadas.
+Simplificar la interfaz que una clase expone al exterior, mejorando la usabilidad y reduciendo la complejidad.
+
+EncapsulamientoAbstracciónHerenciaPolimorfismo
+La abstracción se enfoca en ocultar la complejidad detallada y mostrar solo lo esencial a la parte que necesita conocer esa información. Se logra definiendo clases abstractas o interfaces que representan conceptos de alto nivel.
+
+Objetivos
+
+Permitir a los desarrolladores trabajar con conceptos en un nivel más alto de generalidad.
+Facilitar el manejo de la complejidad al dividir los sistemas en entidades manejables y conceptualmente coherentes.
+
+
+EncapsulamientoAbstracciónHerenciaPolimorfismo
+La herencia permite que una clase (subclase o clase derivada) herede propiedades y métodos de otra clase (superclase o clase base). Facilita la reutilización de código y la creación de jerarquías de clases.
+
+Objetivos
+
+Promover la reutilización de código al permitir que las nuevas clases adopten propiedades y comportamientos de clases existentes.
+Establecer relaciones jerárquicas entre clases, lo que facilita la organización del código.
+
+EncapsulamientoAbstracciónHerenciaPolimorfismo
+El Polimorfismo permite que las subclases definan sus propias implementaciones de métodos mientras comparten la misma interfaz. Esto significa que un método puede tener diferentes comportamientos según el objeto que lo invoque.
+
+Objetivos
+
+Incrementar la flexibilidad y la interoperabilidad de los componentes del software.
+Permitir a los desarrolladores cambiar y extender los comportamientos de las clases base de manera eficiente y efectiva.
+
+Importancia de la POO en el desarrollo de software moderno:
+• Modularidad: La POO permite dividir un programa en pequeñas piezas manejables llamadas objetos, facilitando así la gestión de proyectos complejos.
+• Reutilización de código: A través de la herencia, los objetos pueden heredar características de otros objetos, lo que promueve la reutilización y reduce la redundancia.
+• Flexibilidad y mantenibilidad: Los programas orientados a objetos son más fáciles de modificar y mantener, gracias a la encapsulación y abstracción.
+• Desarrollo colaborativo: La naturaleza modular de la POO facilita el trabajo en equipo, permitiendo a diferentes desarrolladores trabajar en componentes individuales simultáneamente.
+
+La Programación Orientada a Objetos (POO) es un pilar fundamental en el desarrollo de software moderno, ofreciendo un enfoque estructurado y flexible para resolver problemas complejos.
+Al centrarse en los conceptos de Clases y Objetos, así como en sus Propiedades y Métodos, la POO permite a los desarrolladores modelar el mundo real de manera más intuitiva y efectiva. Clases y objetos
+• Clase: Una clase es una plantilla o un plano que define las características (Propiedades) y comportamientos (Métodos) que los objetos creados a partir de la clase tendrán. Piensa en una clase como un "molde" para crear objetos.
+• Objeto: Un objeto es una instancia de una clase. Si la clase fuera un plano, el objeto sería una casa construida a partir de ese plano. Cada objeto tiene su propio conjunto de propiedades y métodos definidos por su clase.
+
+
+
+Ejemplo en C#: 1 En este ejemplo, Coche es una clase que tiene una propiedad color y un método Arrancar(). Luego, creamos un objeto miCoche de tipo Coche, le asignamos el color "Rojo" y llamamos al método Arrancar().
+// Definición de una clase
+class Coche
+{
+// Propiedad de la clase
+public string color;
+// Método de la clase public void Arrancar()
+{ Console.WriteLine("El coche arranca.);
+}
+}
+// Creación de instancias de esa clase
+Coche miCoche = new Coche();
+miCoche.color = "Rojo”
+miCoche .Arrancar();
+
+
+Propiedades y métodos
+• Propiedades: Son características de una clase que se utilizan para almacenar datos. Las propiedades pueden ser de cualquier tipo de datos, como int, string, bool, etc., y permiten acceder y modificar los valores asociados a un objeto.
+• Métodos: Son acciones que una clase puede realizar. Los métodos pueden manipular las propiedades de la clase u otros datos, realizar cálculos o cualquier otra operación relacionada con el objeto.
+
+Ejemplo en C#: 2 En este caso, la clase Persona tiene una propiedad Nombre y un método Saludar(). Después de instanciar un objeto persona de la clase Persona, establecemos su Nombre a "Ana" y llamamos al método Saludar(), que muestra un saludo personalizado.
+class Persona
+{
+// Propiedad
+public string Nombre { get; set; }
+// Método public void Saludar() {
+Console.Writeline("Hola, mi nombre es " + Nombre);
+ }
+ }
+ // Uso de la clase
+ Persona persona = new Persona();
+ persona.Nombre = ‘Ana’;
+ persona.Saludar(); // Salida: Hola, mi nombre es Ana
+
+
+Encapsulamiento
+
+El encapsulamiento es el principio por el cual se ocultan los detalles internos de la implementación de una clase y se muestra a los usuarios solo la funcionalidad necesaria. Esto se logra usando modificadores de acceso en las clases, propiedades y métodos. Propósito:
+• Proteger el estado interno de un objeto contra accesos o modificaciones no autorizadas.
+• Simplificar la interfaz que una clase expone al exterior, mejorando la usabilidad y reduciendo la complejidad.
+
+
+Este código es un ejemplo clásico de encapsulamiento en la Programación Orientada a Objetos, aplicado en el contexto de una clase Automovil en C#. Vamos a desglosarlo para entender cómo se implementa el encapsulamiento:
+Conceptos clave del encapsulamiento:
+• Ocultamiento de datos: El principio de encapsulamiento se centra en ocultar los detalles de la implementación de una clase y exponer solo aquellas partes que son seguras y necesarias para el uso externo. Esto se logra mediante el uso de modificadores de acceso, como private, public, protected.
+• Control de acceso: Permite a la clase controlar cómo se accede y se modifica su estado interno (sus campos o propiedades), evitando que el estado del objeto se corrompa por usos indebidos.
+public class Automovil
+{
+private string marca;
+public string Marca
+{
+get { return marca; }
+set { marca = value;  }
+}
+}
+
+
+Desglose del código:
+• Campo private string marca;: Imagina que marca es un secreto que el automóvil guarda. Al ser private (privado), este secreto no puede ser compartido o cambiado por nadie más fuera del automóvil. Solo el automóvil sabe cuál es su marca y cómo cambiarla.
+• Propiedad marca: Aunque el automóvil quiere mantener su marca como un secreto, también necesita una forma de decirle a los demás cuál es su marca cuando le preguntan, y quizás cambiarla si realmente necesita hacerlo. Aquí es donde la propiedad Marca actúa como un intermediario.
+• Parte get { return marca; }: Esta parte es como decir: "Si alguien quiere saber cuál es mi marca, se la diré, pero solo lo que yo quiera decir". Es una forma controlada de compartir el secreto (marca) con otros.
+• Parte set { marca = value; }: Esto es como decir: "Si alguien necesita cambiar mi marca, lo permitiré, pero lo haré a mi manera y según mis reglas". Así, incluso cuando alguien externo quiere actualizar la marca, la clase Automovil todavía tiene control sobre cómo y cuándo se hace eso. ¿Por qué es importante el encapsulamiento? El encapsulamiento es como tener controles parentales en tu televisor o configuraciones de privacidad en tu perfil de redes sociales. Te permite controlar quién ve o cambia tus cosas importantes (en este caso, la marca del automóvil). Hace que tu código sea seguro y fácil de mantener, porque evita que partes inesperadas de tu programa cambien cosas que no deberían, lo que podría causar errores o comportamientos inesperados. 12
+
+
+
+Abstracción
+
+La abstracción se enfoca en ocultar la complejidad detallada y mostrar solo lo esencial a la parte que necesita conocer esa información.
+Se logra definiendo clases abstractas o interfaces que representan conceptos de alto nivel. Propósito:
+• Permitir a los desarrolladores trabajar con conceptos en un nivel más alto de generalidad. • Facilitar el manejo de la complejidad al dividir los sistemas en entidades manejables y conceptualmente coherentes.
+Ejemplo:
+Este código es un ejemplo de cómo se utiliza la abstracción en la programación orientada a objetos, específicamente aquí en C#.
+public abstract
+class Vehiculo
+{
+public abstract void Moverse();
+}
+public class Bicicleta : Vehiculo
+{
+public override void Moverse()
+{
+Console .NriteLine(“Pedaleando la bicicleta”);
+ }
+  }
+
+
+
+La abstracción se trata de enfocarse en las operaciones que un objeto puede realizar, sin entrar en los detalles de cómo se realizan esas operaciones.
+Es como saber que tu auto puede llevarte del punto A al punto B, sin necesidad de entender todos los detalles mecánicos de cómo funciona el auto.
+Desglose del código:
+• public abstract class Vehiculo: Piensa en "Vehículo" como la idea general de cualquier cosa que pueda moverse de un lugar a otro. No es un vehículo específico, sino más bien una idea o concepto de lo que todos los vehículos pueden hacer. Al decir abstract, estamos diciendo que esta idea es tan general que no podemos definir un "Vehículo" en sí mismo sin más detalles.
+• public abstract void Moverse();: Aquí estamos diciendo que todos los vehículos deben ser capaces de "moverse", pero no especificamos cómo. Es como decir: "Todos los vehículos se mueven, pero cada uno lo hace a su manera". No sabemos si se mueven pedaleando, volando o navegando, solo sabemos que pueden moverse.
+• public class Bicicleta : Vehiculo: Ahora estamos siendo más específicos. Estamos diciendo que una "Bicicleta" es un tipo de "Vehículo". Al decir : Vehiculo, estamos haciendo que la "Bicicleta" herede la idea general de ser un "Vehículo".
+• public override void Moverse() en la clase Bicicleta: Aquí es donde damos los detalles específicos de cómo se mueve una "Bicicleta". Decimos que cuando una bicicleta se "mueve", está "Pedaleando la bicicleta". Hemos tomado la idea general de "moverse" de la clase "Vehículo" y hemos dado una implementación específica que tiene sentido para una bicicleta.
+¿Por qué es importante la abstracción? La abstracción es como tener una receta básica que puedes adaptar según lo que tengas en tu cocina.
+Sabes que necesitas proteínas, vegetales y algún tipo de grano, pero puedes elegir entre pollo, brócoli y arroz o tofu, zanahorias y quinoa.
+
+De la misma manera, la abstracción te permite trabajar con ideas generales en tu código, como "mover un vehículo", y luego especificar los detalles, como "pedalear una bicicleta", según lo que necesites para tu programa.
+Esto hace que tu código sea más flexible y reutilizable, ya que puedes introducir nuevos tipos de vehículos sin cambiar la forma en que tu programa entiende el concepto de "moverse".
+Herencia
+Definición: La herencia permite que una clase (subclase o clase derivada) herede propiedades y métodos de otra clase (superclase o clase base).
+Facilita la reutilización de código y la creación de jerarquías de clases. Propósito:
+• Promover la reutilización de código al permitir que las nuevas clases adopten propiedades y comportamientos de clases existentes.
+• Establecer relaciones jerárquicas entre clases, lo que facilita la organización del código.
+
+Ejemplo Este código es un ejemplo de cómo se utiliza la herencia en la programación, especialmente aquí en C#.
+La herencia es como recibir rasgos o habilidades de tus padres.
+En este caso, "Coche" es como un hijo de "Vehículo" y hereda una habilidad de "Vehículo", que es "EncenderMotor".
+Pero además, el "Coche" tiene su propia habilidad única, que es "Acelerar". Vamos a descomponer el código para entenderlo mejor.
+public class Vehiculo
+{
+public void Encenderllotor()
+{
+Console.MriteLine(“lotoz encendido”);
+}
+}
+public class Coche : Vehiculo
+{
+public void Acelerar()
+{
+Console.WriteLine("Acelerando”);
+}
+}
+
+Desglose de Código: • public class Vehiculo: Piensa en "Vehículo" como la categoría general de cosas que pueden transportarte de un lugar a otro.
+En este caso, todos los "Vehículos" tienen la habilidad de "encender su motor".
+• public void EncenderMotor() en la clase Vehículo: Aquí estamos diciendo que cualquier "Vehículo" puede "encender su motor", y cuando lo hace, anuncia que el "Motor está encendido".
+• public class Coche : Vehiculo: Al decir "Coche : Vehiculo", estamos haciendo que el "Coche" sea una especie especial de "Vehículo". Esto significa que el "Coche" puede hacer todo lo que cualquier "Vehículo" puede hacer (como "encender el motor") más algunas cosas adicionales.
+• public void Acelerar() en la clase Coche: Esta es la habilidad especial que solo los "Coches" tienen, que es "Acelerar". No todos los "Vehículos" pueden hacer esto de la misma manera que un "Coche". Cuando un "Coche" acelera, dice "Acelerando".
+¿Por qué es importante la herencia? La herencia es como tener una caja de herramientas básica que recibiste de tus padres.
+Puedes usar todas esas herramientas básicas, pero con el tiempo, también agregas algunas herramientas especiales a tu caja que solo tú necesitas.
+De la misma manera, en programación, la herencia te permite empezar con un conjunto de funcionalidades básicas y luego agregar más específicas según las necesidades de tus "hijos" (o clases derivadas, como "Coche").
+Esto hace que tu código sea más organizado y evita repetir las mismas funciones en todas las clases, ya que las clases "hijas" pueden simplemente heredarlas de sus clases "padres".
+
+
+Polimorfismo
+
+El polimorfismo permite que las subclases definan sus propias implementaciones de métodos mientras comparten la misma interfaz.
+Esto significa que un método puede tener diferentes comportamientos según el objeto que lo invoque.
+Propósito:
+• Incrementar la flexibilidad y la interoperabilidad de los componentes del software.
+• Permitir a los desarrolladores cambiar y extender los comportamientos de las clases base de manera eficiente y efectiva.
+Ejemplo
+Este código es un ejemplo de polimorfismo en la programación orientada a objetos, específicamente en C#.
+public class Animal
+{
+public virtual void HacerSonido()
+{
+Console.WriteLine(“Algún sonido”);
+}
+}
+
+
+
+Polimorfismo
+
+El polimorfismo permite que las subclases definan sus propias implementaciones de métodos mientras comparten la misma interfaz.
+Esto significa que un método puede tener diferentes comportamientos según el objeto que lo invoque.
+Propósito:
+• Incrementar la flexibilidad y la interoperabilidad de los componentes del software.
+• Permitir a los desarrolladores cambiar y extender los comportamientos de las clases base de manera eficiente y efectiva.
+Ejemplo
+Este código es un ejemplo de polimorfismo en la programación orientada a objetos, específicamente en C#.
+ public class Animal
+ {
+ public virtual void HacerSonido()
+ {
+ Console.WriteLine(“Algún sonido”);
+ }
+ }
+
+
+¿Por qué es importante el polimorfismo? El polimorfismo es como tener un equipo de superhéroes donde cada miembro tiene la misma misión pero posee habilidades únicas para lograrla.
+Esto permite flexibilidad y reutilización en la programación: puedes escribir código que trabaje con "Animales" en general, y ese mismo código funcionará correctamente, ya sea con un "Perro", un "Gato" o cualquier otro animal que decidas crear más adelante.
+Esto hace que tu código sea más fácil de extender y mantener.

@@ -1,0 +1,703 @@
+BACKEND AVANZADO
+
+$miNumero = 10;
+miCadena = "Hola, mundo";
+$saludo = ¡Hola, mundo!”;
+
+$edad = 25;
+
+$esCliente = True;
+
+$frutas = array(“Manzana”, “Naranja”, “Plátano”);
+
+$miCoche = new Coche();
+
+$nombre = NULL;
+
+$suma = 5 + 3; // Resultado: 8
+$numero = 5;
+$numero += 3; // Equivale a $numero = $numero + 3
+
+// Uso de operadores de asignación
+$contador = 1;
+$contador += 5;
+// Incrementa $contador en 5
+// Uso de operadores de comparación y lógicos para control de flujo
+if ($edad >= 18 88 &&  $tieneLicencia) {
+ echo "Puedes conducir."; }
+ else {
+ echo "No cumples con los requisitos para conducir.";
+ }
+
+ La sentencia if es la forma más básica de control de flujo en PHP. Se utiliza para ejecutar un bloque de código solo si una condición dada es verdadera.
+
+ Sintaxis:
+
+ if (condición) {
+
+ // Código a ejecutar si la condición es verdadera
+
+ }
+
+ Ejemplo:
+
+ $edad = 20;
+
+ if ($edad >= 18) {
+
+ echo "Eres mayor de edad.";
+
+ }
+
+ Este código verificará si la variable $edad es 18 o más. Si es así, imprimirá "Eres mayor de edad".
+
+ Sentencia Else
+ La sentencia else se usa en combinación con if para ejecutar un bloque de código alternativo cuando la condición if no se cumple.
+
+ Sintaxis:
+
+ if (condición) {
+
+ // Código a ejecutar si la condición es verdadera
+
+                               } else {
+
+                               // Código a ejecutar si la condición es falsa
+
+                               }
+
+ }
+
+ Ejemplo:
+
+ $edad = 16;
+
+ if ($edad >= 18) {
+
+ echo "Eres mayor de edad”;
+
+ } else {
+
+ echo "No eres mayor de edad.";
+
+ }
+
+ Este código imprimirá "No eres mayor de edad" si $edad es menor que 18.
+
+ Estructuras iterativas (bucles)
+ Los bucles nos permiten ejecutar un bloque de código repetidamente, lo que es esencial para tareas como:
+
+ procesar cada elemento de un array,
+ realizar operaciones matemáticas repetitivas
+ o simplemente repetir una acción hasta que se cumpla una condición específica.
+ Conozcamos los bucles más comunes en PHP: for, while, do-while, y foreach.
+
+
+
+ Sentencia Elseif
+ elseif permite verificar múltiples condiciones en secuencia. Si la condición if no se cumple, PHP verificará la siguiente condición elseif, y así sucesivamente.
+
+ Sintaxis:
+
+ If (condicion1) {
+
+ // Código a ejecutar si la Condición1 es verdadera
+
+ } elseif (condicion2) {
+
+ // Código a ejecutar si la Condición2 es verdadera
+
+ } else {
+
+ // Código a ejecutar cuando ninguna de las condiciones anteriores es verdadera
+
+ }
+
+ Ejemplo:
+
+ $calificacion = 85;
+
+ If ($calificacion >= 90) {
+
+ echo “Excelente”;
+
+ } elseif (($calificacion >= 80) {
+
+ echo “Muy bien”;
+
+ } else {
+
+ echo “Necesitas mejorar”;
+
+ }
+
+ Este código imprimirá "Muy bien" si $calificacion está entre 80 y 89.
+
+ Estructuras iterativas (bucles)
+ Los bucles nos permiten ejecutar un bloque de código repetidamente, lo que es esencial para tareas como:
+
+ procesar cada elemento de un array,
+ realizar operaciones matemáticas repetitivas
+ o simplemente repetir una acción hasta que se cumpla una condición específica.
+ Conozcamos los bucles más comunes en PHP: for, while, do-while, y foreach.
+
+
+
+
+ Bucle For
+ El bucle for es ideal para situaciones donde sabes de antemano cuántas veces necesitas repetir una acción.
+
+ Sintaxis:
+
+ for (inicialización; condición; incremento) {
+
+ // Código a ejecutar en cada interacción
+
+ }
+
+ Ejemplo:
+
+ for ($i =1; $i <= 10; $i++) {
+
+ echo $i . " “;
+
+ }
+
+ Este código imprimirá los números del 1 al 10 en la pantalla, cada uno seguido de un espacio.
+
+
+ Bucle While
+ Utiliza el bucle while cuando quieres repetir una acción mientras una condición sea verdadera, pero no sabes cuántas veces necesitarás iterar.
+
+ Sintaxis:
+
+ while (condición) {
+
+ // Código a ejecutar mientras la condición sea verdadera
+
+ }
+
+ Ejemplo:
+
+ $i =1;
+
+ while ($i <= 10) {
+
+ echo $i ." “ ;
+
+ $i++
+
+ }
+
+ Al igual que el bucle for del ejemplo anterior, esto imprimirá los números del 1 al 10.
+
+
+
+ El bucle do-while es similar al while, pero garantiza que el bloque de código se ejecute al menos una vez antes de verificar la condición.
+
+ Sintaxis:
+
+ do {
+
+ // Código a ejecutar
+
+ } while (condición);
+
+ Ejemplo:
+
+ $i = 1;
+
+ do {
+
+ echo $i ." “ ;
+
+ $i++
+
+ } while ($i <= 10);
+
+ Este bucle también imprimirá los números del 1 al 10, asegurando que el cuerpo del bucle se ejecute al menos una vez.
+
+
+
+
+ Bucles ForEach
+ El bucle foreach es específicamente diseñado para iterar sobre los elementos de un array, lo que lo hace extremadamente útil para trabajar con colecciones de datos.
+
+ Sintaxis:
+
+ foreach (Sarray as $valor) {
+
+ // Código a ejecutar para cada elemento del array
+
+ }
+
+ Ejemplo:
+
+ $colores = ["rojo", "verde", "azul"];
+
+ foreach ($colores as $color) {
+
+ echo $color . “ ";
+
+ }
+
+ Este código imprimirá cada color en el array $colores, seguido de un espacio.
+
+
+
+
+
+if (condición) {
+ // Código a ejecutar si la condición es verdadera
+}
+
+$edad = 20;
+if ($edad >= 18) {
+echo "Eres mayor de edad.";
+}
+
+
+
+
+if (condición) {
+// Código a ejecutar si la condición es verdadera
+}
+else {
+// Código a ejecutar si la condición es falsa
+}
+
+$edad = 16; if ($edad >= 18) { echo "Eres mayor de edad”; } else { echo "No eres mayor de edad."; }
+
+
+
+
+if (condicion1) {
+// Código a ejecutar si la Condición1 es verdadera
+}
+elseif (condicion2) {
+// Código a ejecutar si la Condición2 es verdadera
+}
+else { // Código a ejecutar cuando ninguna de las condiciones anteriores es verdadera
+}
+
+
+$calificacion = 85; If ($calificacion >= 90) { echo “Excelente”;
+}
+elseif (($calificacion >= 80) { echo “Muy bien”;
+}
+else { echo “Necesitas mejorar”;
+}
+
+
+condición ? valorSiVerdadero : valorSiFalso;
+
+
+$edad = 20;
+$mensaje = $edad >= 18 ? “Eres mayor de edad : “No eres mayor de edad”;
+echo $mensaje;
+
+
+for (inicialización; condición; incremento) {
+// Código a ejecutar en cada interacción
+}
+
+
+
+for ($i =1; $i <= 10; $i++) {
+echo $i . " “;
+}
+
+
+while (condición) {
+// Código a ejecutar mientras la condición sea verdadera
+}
+
+
+$i =1; while ($i <= 10) {
+echo $i ." “ ;
+$i++
+}
+
+
+do {
+// Código a ejecutar
+}
+while (condición);
+
+
+$i = 1;
+do {
+echo $i ." “ ;
+$i++
+}
+while ($i <= 10);
+
+
+
+foreach (Sarray as $valor) {
+// Código a ejecutar para cada elemento del array
+}
+
+
+$colores = ["zojo", "verde", "azul"];
+foreach ($colores as $color) {
+echo $color . “ ";
+}
+
+
+while (condición) {
+if (condiciónParaTerminar) {
+break;
+}
+//Código a ejecutar
+}
+
+for ($i =1; $i <= 10; $i++) { if $i == 5 {
+break;
+// Termina el bucle si $i es igual a 5
+}
+echo $i . “ “;
+}
+
+
+for ($i =1; $i <= 10; $i++) {
+ if (condiciónParaSaltar) {
+continue;
+}
+// Código para ejecutar si la condición no se cumple
+}
+
+
+
+for ($i =1; $i <= 10; $i++) {
+if ($i == 5) {
+continue;
+// Se salta el resto del código si $i es igual o menor que  5
+}
+echo $i . “ “;
+}
+
+
+Sintaxis básica:
+La declaración de una función comienza con la palabra clave function, seguida del nombre de la función, un par de paréntesis que pueden contener parámetros y un bloque de código encerrado en llaves {}. Observa el código:
+
+function nombreDeLaFuncion() {
+
+// Código a ejecutar
+
+}
+
+
+Las funciones pueden aceptar datos de entrada llamados parámetros, que se especifican dentro de los paréntesis en la declaración de la función. Los parámetros permiten que las funciones sean más flexibles y reutilizables. Observa:
+
+function nombreDeLaFuncion() {
+
+// Código a ejecutar
+
+}
+
+La función saludar se define con:
+
+la palabra clave function,
+seguida del nombre de la función (saludar)
+y la lista de parámetros entre paréntesis ($nombre en este caso).
+Dentro de las llaves {} se encuentra el cuerpo de la función, donde defines lo que la función debe hacer. En este caso, estamos concatenando el parámetro $nombre con un saludo y utilizando echo para imprimirlo:
+
+function saludar(Snombre) {
+
+echo "iHola, " . $nombre . "! ¿Cómo estás?";
+
+}
+
+En este ejemplo, la función saludar tiene un parámetro llamado $nombre. Cuando llamas a la función, necesitas proporcionar un valor para ese este parámetro:
+
+Saludar(“Juan”);
+
+Al llamar a la función saludar y pasarle un argumento (como "Juan" o "Ana"), ese argumento se asigna al parámetro $nombre dentro de la función, y el código dentro del cuerpo de la función se ejecuta utilizando ese valor. Así, este código imprimirá:
+
+¡Hola, Juan! ¿Cómo estás?
+
+Valores de retorno
+Las funciones pueden devolver valores utilizando la palabra clave return. El valor devuelto puede ser utilizado en el lugar donde se llamó a la función.
+
+function sumar($a, $b) {
+
+return $a + $b;
+
+}
+
+Los valores de retorno son la manera en que una función puede enviar un resultado de vuelta al código que la invocó. Esto es extremadamente útil cuando necesitas que la función realice algún tipo de cálculo o procesamiento y esperas utilizar el resultado de ese proceso en otra parte de tu programa.
+
+Supongamos que quieres crear una función que sume dos números y devuelva el resultado. Aquí está cómo podrías hacerlo:
+
+function sumar($numerol, $numero2) {
+
+$suma = $numero1 + $numero2;
+
+return $suma;
+
+}
+
+En este ejemplo, la función sumar toma dos parámetros ($numero1 y $numero2), suma estos dos números que adoptaran los valores de los números que queramos sumar.
+
+Dentro de la función, los dos números se suman y el resultado se almacena en la variable $suma.
+
+La palabra clave return se utiliza para enviar el valor de $suma de vuelta al código que llamó a la función.
+
+Al llamar a la función sumar, el resultado de la función (el valor de $suma) se almacena en la variable $resultado. Este valor puede ser usado luego como cualquier otra variable, en este caso, imprimiéndolo con echo
+
+$resultado = sumar(5, 7);
+
+echo “El resultado de la suma es: " . $resultado;
+
+Este código imprimirá:
+
+El resultado de la suma es: 12
+
+function nombreDeLaFuncion() {
+// Código a ejecutar
+}
+
+function saludar(Snombre) {
+echo "iHola, " . $nombre . "! ¿Cómo estás?";
+}
+
+
+VALORES DE RETORNO
+
+Saludar(“Juan”);
+¡Hola, Juan! ¿Cómo estás?
+
+
+function sumar($a, $b) {
+return $a + $b;
+}
+
+function sumar($numerol, $numero2) {
+$suma = $numero1 + $numero2;
+return $suma;
+}
+
+$resultado = sumar(5, 7);
+echo “El resultado de la suma es: " . $resultado;
+
+El resultado de la suma es: 12
+
+
+function calcularArea($ancho, $alto) {
+return $ancho * $alto;
+}
+
+
+<form action="procesar.php" method="POST">
+Nombre: <input type="text" name="nombre" /><br/>
+Edad:
+<input typo="text" name="edad" /><br/>
+<input type="submit" value="Enviar" />
+</form>
+
+
+
+Conexión a MySQL desde PHP
+Antes de sumergirnos en la conexión entre PHP y MySQL, es crucial asegurarnos de que nuestro entorno de desarrollo esté configurado correctamente. Una vez que tenemos configurado el entorno, lo primero que hay que hacer es probarlo. Veamos cómo:
+
+Paso 1:
+Inicio de servicios
+Asegúrate de que los servicios de Apache (o tu servidor web) y MySQL estén en funcionamiento. Esto se puede hacer desde el panel de control de XAMPP, WAMP o el software que estés utilizando.
+
+Paso 2:
+Verificación
+Abre tu navegador y visita http://localhost. Deberías ver la página de inicio de tu paquete de software, lo que indica que el servidor web está funcionando correctamente.
+
+Para verificar el servidor de bases de datos, puedes acceder a phpMyAdmin desde el panel de control o visitando http://localhost/phpmyadmin.
+
+
+Estableciendo una conexión con MySQL
+Una vez confirmado que nuestro entorno de desarrollo está funcionando como se espera, el próximo paso es establecer una conexión entre PHP y nuestra base de datos MySQL. Para esto, utilizaremos PDO (PHP Data Objects), que ofrece una interfaz consistente para trabajar con bases de datos y proporciona una capa de seguridad adicional mediante el uso de sentencias preparadas.
+
+PDO es una extensión de PHP que proporciona una interfaz de acceso a bases de datos.
+
+La principal ventaja de PDO es que permite a los desarrolladores trabajar con diferentes sistemas de gestión de bases de datos (como MySQL, PostgreSQL, SQLite, entre otros) utilizando un mismo conjunto de funciones. Esto hace que el código sea más portable y flexible, ya que puedes cambiar el sistema de base de datos subyacente sin necesidad de reescribir tus consultas de acceso a datos, siempre que uses PDO para la interacción con la base de datos.
+
+Abstracción de la base de datos
+PDO proporciona una capa de abstracción para el acceso a la base de datos, lo que significa que puedes usar los mismos métodos para consultar y manipular datos en diferentes sistemas de bases de datos.
+
+Sentencias preparadas y parametrizadas
+PDO soporta el uso de sentencias preparadas, lo que mejora la seguridad y la eficiencia de las consultas. Las sentencias preparadas evitan la inyección SQL al separar la instrucción SQL de los datos.
+
+
+Manejo de errores
+PDO ofrece un sólido manejo de errores mediante excepciones. Puedes envolver tus operaciones de base de datos en bloques try-catch para capturar y gestionar excepciones de manera efectiva.
+
+
+Transacciones
+Con PDO, puedes agrupar varias operaciones de base de datos en una única transacción, lo que te permite revertir todas las operaciones si algo sale mal, garantizando la integridad de tus datos.
+
+
+Conexión segura a través de PDO
+Aquí hay un ejemplo básico de cómo establecer una conexión con una base de datos MySQL utilizando PDO:
+
+<?php
+
+$dsn = 'nysql:host=localhost;dbname=’mi_base_de_datos’;
+
+Susuario = ‘mi_usuario’;
+
+Scontraseña = ‘mi_contrasena’;
+
+try {
+
+$pdo = new PDO($dsn, $usuario, $contrasena);
+
+Spdo->setAttribute(PDO: :ATTR_ERRMODE, PDO: :ERRMODE EXCEPTION);
+
+echo "Conexión establecida”;
+
+} catch (PDOException $e) {
+
+echo "Error al conect:ar a la base de datos: " . Se->getMessage();
+
+}
+
+?>
+
+El ejemplo de conexión con PDO muestra cómo establecer una conexión entre un script PHP y una base de datos MySQL utilizando la extensión PDO de PHP.
+
+El script de conexión a la base de datos usando PDO se puede conceptualizar en dos partes principales:
+
+Definición de variables
+
+
+En las primeras líneas, se definen variables importantes que se utilizarán para establecer la conexión. Estas incluyen:
+
+DSN (Data Source Name): es una cadena de texto que contiene la información necesaria para conectarse a la base de datos. En el ejemplo, el DSN incluye el tipo de base de datos (mysql), el host (localhost) y el nombre de la base de datos (dbname=mi_base_de_datos).
+Credenciales de usuario: las variables para el nombre de usuario ($usuario) y la contraseña ($contraseña) que son necesarias para la autenticación en el servidor de bases de datos.
+Observa el código:
+
+<?php.
+
+$dsn = 'nysql:host=localhost;dbname=mi_base_de_datos ';
+
+$usuario = 'mi_usuario';
+
+$contrasena = 'mi_contrasena'
+
+
+
+
+Script de conexión propiamente dicho
+Esta parte del script utiliza las variables definidas anteriormente para intentar establecer una conexión con la base de datos a través de PDO. Se compone de:
+
+Creación de la Instancia PDO: se crea un nuevo objeto PDO pasando el DSN y las credenciales como argumento Este objeto representa la conexión a la base de datos.
+Configuración de atributos: se configura el objeto PDO para que utilice un modo de manejo de errores que lance excepciones, lo que facilita la captura y el manejo de errores.
+Bloque Try-Catch: se utiliza para envolver el intento de conexión y cualquier operación subsiguiente en un bloque de manejo de errores. Si la conexión es exitosa, se ejecuta el código dentro del bloque try; si ocurre un error, se captura con el bloque catch y se maneja adecuadamente, por ejemplo, mostrando un mensaje de error.
+Observa el código:
+
+try {
+
+$pdo = new PDO(Sdsn, Susuario, $contrasena);
+
+Spdo->setAttribute(PDO: :ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+
+echo "Conexión establecida”;
+
+} catch (PDOException $e) {
+
+echo "Error al conectar a la base de datos: “ . $e->getMessage();
+
+}
+
+?>
+
+
+Resultado de la conexión PDO
+El resultado de ejecutar el script de conexión a través de PDO depende de si la conexión a la base de datos se realiza con éxito o si se encuentra con un error:
+
+◄1 2 ►
+Conexión exitosa
+Si el script logra establecer una conexión exitosa con la base de datos MySQL utilizando las credenciales y el DSN proporcionados, se ejecutará el código dentro del bloque try sin problemas.
+
+Dado que el único código dentro del bloque try es una instrucción echo "Conexión exitosa";, el resultado será que el script imprime el mensaje "Conexión exitosa" en la página web o la consola, indicando que la conexión con la base de datos se ha establecido correctamente.
+
+Una vez establecida una conexión exitosa a la base de datos utilizando PDO en PHP, es posible realizar operaciones CRUD (Crear, Leer, Actualizar, Eliminar) sobre la base de datos. De estas operaciones hablaremos en el siguiente apartado
+
+En resumen, el resultado del script será un mensaje que indica si la conexión fue exitosa o no, y en caso de error, proporcionará detalles adicionales para ayudar a diagnosticar y solucionar el problema de conexión.
+
+
+Error en la conexión
+Si ocurre un error durante el intento de conexión (por ejemplo, si las credenciales son incorrectas, el servidor de la base de datos no responde, el nombre de la base de datos es incorrecto, etc.), PDO lanzará una excepción debido a la configuración PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION.
+
+El bloque catch capturará esta excepción y ejecutará el código dentro de él, que es otra instrucción echo pero, esta vez, mostrando el mensaje "Error al conectar a la base de datos: " seguido del mensaje de error específico proporcionado por el objeto de excepción ($e->getMessage()). Este mensaje de error proporcionará más detalles sobre la naturaleza del problema que impidió la conexión exitosa.
+
+
+
+Ejecutando consultas SQL desde PHP Para interactuar con una base de datos MySQL desde PHP, y como hemos hecho en el apartado anterior, utilizamos PDO (PHP Data Objects), que ofrece una capa de abstracción para trabajar con diferentes sistemas de bases de datos mediante el mismo conjunto de funciones. A continuación, se muestran ejemplos de cómo realizar operaciones CRUD utilizando PDO: Crear (INSERT): 4 Este ejemplo inserta un nuevo registro en la tabla llamada "tabla".  Las variables :valor1 y :valor2 son marcadores de posición para los valores reales que se insertarán, que se pasan al método execute() como un array asociativo. Este método de inserción ayuda a prevenir la inyección SQL y hace que el código sea más seguro y fácil de leer. Leer (SELECT):
+$sql =  "INSERT INTO tabla (columna1, columna2) VALUES (:valor1, :valor2)”;
+$stmt = $pdo->prepare($sql);
+$stmt->execute(['valor1' => $valor1, 'valor2' => $valor2]);
+$sql = "SELECT columnal, columna2 FROM tabla WHERE condicion = :condicion”;
+$stmt = Spdo->prepare($sql);
+$stmt-=>execute([ 'condicion' =>$valorCondicion]);
+$resultado = $stmt->fetchAll();
+
+
+En este ejemplo, se realiza una consulta SELECT para recuperar los valores de columna1 y columna2 de todos los registros en "tabla" que cumplan con una condición específica. Los resultados de la consulta se almacenan en la variable $resultado mediante el método fetchAll(), que devuelve un array que contiene todas las filas del conjunto de resultados. Actualizar (UPDATE): 6 Este código actualiza los registros en "tabla", estableciendo un nuevo valor para columna1 donde se cumpla una condición determinada. Al igual que en los ejemplos anteriores, se utilizan marcadores de posición y el método execute() para pasar los valores, lo que mejora la seguridad y la claridad del código. Eliminar (DELETE): 7 Este fragmento de código elimina los registros de "tabla" que cumplan con una condición específica. Al utilizar sentencias preparadas, este método de eliminación previene la inyección SQL y asegura que solo se eliminen los registros deseados.
+$sgl = "UPDATE tabla SET columna1 = :nuevoValor1 WHERE condicion = :condicion”
+$stmt = $pdo->prepare($sql);
+$stmt->execute([ “nuevoValor1” => $nuevoValor1, 'condicion' => $valorCondicion]);
+$sql = “DELETE FROM tabla WHERE condicion = :condicion”;
+$stmt = $pdo->prepare($sql);
+$stmt->execute([ 'condicion' => $valorCondicion]);
+
+Cada una de estas operaciones utiliza sentencias preparadas para mejorar la seguridad, evitando inyecciones SQL y facilitando el manejo de los datos. Dominar las operaciones CRUD es esencial para cualquier desarrollador web que trabaje con bases de datos. A través de la utilización de PDO en PHP, podemos asegurar una interacción segura y eficiente con nuestra base de datos MySQL, lo que nos permite construir aplicaciones web dinámicas y ricas en datos. Te animamos a practicar estas operaciones y a explorar las diversas funciones que PDO ofrece para trabajar con bases de datos en PHP. 19
+
+
+
+
+
+nyección SQL La inyección SQL es un tipo de ataque de seguridad que ocurre cuando un atacante logra "inyectar" instrucciones SQL maliciosas en una consulta a través de la entrada de datos de la aplicación. Esto puede permitir al atacante leer, modificar o eliminar datos de la base de datos de manera no autorizada. Una de las maneras más efectivas de prevenir la inyección SQL es utilizar consultas preparadas, que separan claramente los datos de las instrucciones SQL, impidiendo que los datos de entrada alteren la estructura de la consulta. PDO ofrece soporte para consultas preparadas, lo que facilita su implementación en PHP: 8 En este ejemplo, :valor es un parámetro en la consulta preparada que se vincula a una variable PHP $valor usando bindParam(). Esto asegura que el valor se trate como datos, eliminando el riesgo de inyección SQL.
+$stmt = $pdo->prepare( "INSERT INTO table (columna) VALUES (:valor”);
+$stmt->bindParam(' :valor', $valor, PDO::PARAM_STR);
+$stmt->execute();
+
+
+alidación de datos Validar y sanear los datos antes de enviarlos a la base de datos es crucial para asegurar que solo se procesen datos correctos y seguros. La validación implica comprobar que los datos recibidos cumplen con los criterios esperados (por ejemplo, que un campo de correo electrónico contenga una dirección de correo válida). Además de la validación, la sanitización implica limpiar los datos para eliminar o codificar caracteres potencialmente peligrosos. PHP ofrece varias funciones para filtrar y sanear datos, como filter_var() con los filtros adecuados: 9 Este ejemplo muestra cómo sanear una dirección de correo electrónico, eliminando o codificando caracteres que no sean apropiados para un campo de correo electrónico. La seguridad en la interacción con bases de datos es una responsabilidad fundamental del desarrollador. La implementación de consultas preparadas para prevenir la inyección SQL y la adopción de rigurosas prácticas de validación y sanitización de datos son pasos esenciales para proteger tu aplicación y a tus usuarios. Te alentamos a integrar estas prácticas de seguridad en todos tus proyectos de desarrollo web con PHP y MySQL.
+$emailLimpio = filter_var($email, FILTER_SANITIZE EMAIL);
+
+
+
+______     __   __     _____     ______     ______
+/\  ___\   /\ "-.\ \   /\  __-.  /\  __ \   /\  == \
+\ \  __\   \ \ \-.  \  \ \ \/\ \ \ \ \/\ \  \ \  __<
+\ \_____\  \ \_\\"\_\  \ \____-  \ \_____\  \ \_\ \_\
+ \/_____/   \/_/ \/_/   \/____/   \/_____/   \/_/ /_/
+
+Welcome to Endor! You can find the htdocs folder on: /var/www/localhost/htdocs/. Any folder and PHP script there will be accessible on the inner browser.
+
+localhost:~# <?php $dsn = 'nysql:host=localhost;dbname=mi_base_de
+_datos; Susuario = mi_usuario; Scontrase?a = mi_contrasena; try {
+} ?> $pdo = new PDO($dsn, $usuario, $contrasena); Spdo->setAttri
+bute(PDO: :ATTR_ERRMODE, PDO: :ERRMODE EXCEPTION); echo "Conexi?n
+establecida; } catch (PDOException $e) { echo "Error al conect:a
+r a la base de datos: " . Se->getMessage();
+>
+> <?php. $dsn = 'nysql:host=localhost;dbname=mi_base_de_datos ';
+$usuario = 'mi_usuario'; $contrasena = 'mi_contrasena'
+> try { $pdo = new PDO($dsn, $usuario, $contrasena); $pdo->setAtt
+ribute(PDO: :ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION); echo "Conexi?
+n establecida; } catch (PDOException $e) { echo "Error al conecta
+r a la base de datos:  . $e->getMessage(); } ?>
+> $sql =  "INSERT INTO tabla (columna1, columna2) VALUES (:valor1
+, :valor2); $stmt = $pdo->prepare($sql); $stmt->execute(['valor1'
+=> $valor1, 'valor2' => $valor2]);
+> $sgl = "UPDATE tabla SET columna1 = :nuevoValor1 WHERE condicio
+n = :condicion $stmt = $pdo->prepare($sql); $stmt->execute([ nuev
+oValor1 => $nuevoValor1, 'condicion' => $valorCondicion]);
+> $sql = DELETE FROM tabla WHERE condicion = :condicion; $stmt =
+$pdo->prepare($sql); $stmt->execute([ 'condicion' => $valorCondic
+ion]);
+> $stmt = $pdo->prepare( "INSERT INTO table (columna) VALUES (:va
+lor); $stmt->bindParam(' :valor', $valor, PDO::PARAM_STR); $stmt-
+>execute();
+> $emailLimpio = filter_var($email, FILTER_SANITIZE EMAIL);
+>

@@ -1,0 +1,428 @@
+Cada programa en Java se construye alrededor de la idea de clases y objetos. Un programa Java típico puede contener una o varias clases, pero al menos debe tener una clase que contenga un método main(), el punto de entrada del programa.
+
+Veamos los componentes clave de un programa Java:
+
+Paquete (Package)
+Al inicio de un archivo Java, puedes encontrar una declaración de paquete que es opcional pero recomendada. Los paquetes ayudan a organizar el código y evitar conflictos de nombres. Por ejemplo, package com.miapp;.
+
+◄1 2 3 4►
+Aquí tienes un ejemplo de estructura básica:
+
+package com.miapp; // Declaración del paquete
+
+import java.util.Scanner; // Importación de la clase Scanner
+
+public class MiPrimeraClase {  //Declaración de la clase
+
+public static void main(Stringl] args) { //Método main
+
+// Código que se ejecutará cuando el programa inicie
+
+System.out.println("¡Hola, mundo!");
+
+}
+
+}
+
+Pasos para la instalación: 1. Descarga el JDK desde el sitio web oficial de Oracle Java o adopta un JDK de una distribución de código abierto como AdoptOpenJDK. 2. Sigue las instrucciones de instalación específicas para tu sistema operativo (Windows, macOS, Linux). 3. Configura las variables de entorno, como JAVA_HOME, y actualiza el PATH del sistema para incluir el directorio bin del JDK. Este proceso permite al sistema operativo localizar las herramientas de Java necesarias para desarrollar y ejecutar aplicaciones Java. Aquí te explico cómo hacerlo: • Configuración de JAVA_HOME2: JAVA_HOME es una variable de entorno que apunta al directorio de instalación del JDK. Esta 2Cómo configurar JAVA_HOME: Windows: Busca "Variables de entorno" en el menú de inicio y selecciona "Editar las variables de entorno del sistema". En la ventana de Propiedades del Sistema, haz clic en "Variables de entorno". Bajo "Variables del sistema", haz clic en "Nueva" y añade JAVA_HOME como nombre de la variable. En el campo "Valor de la variable", introduce el camino al directorio donde instalaste el JDK, por ejemplo, C:\Program Files\Java\jdk-<version>. macOS y Linux: Abre la terminal. Edita tu archivo de perfil, como .bash_profile, .bashrc, o .zshrc, dependiendo de tu shell. Añade la siguiente línea al final del archivo: export JAVA_HOME=$(/usr/libexec/java_home) en macOS o export JAVA_HOME=/path/to/jdk en Linux.
+
+
+
+ejecutar: 4 Si ves la versión de Java que instalaste, significa que JAVA_HOME y PATH están correctamente configurados y tu sistema está listo para compilar y ejecutar aplicaciones Java. Configurar correctamente estas variables de entorno asegura que las herramientas y aplicaciones Java puedan ejecutarse sin problemas, facilitando el desarrollo y la ejecución de proyectos Java en tu máquina local. Guarda y cierra el archivo, y luego ejecuta source ~/.bash_profile (o el archivo correspondiente) para recargar la configuración. 3Cómo actualizar el PATH: Windows: Siguiendo los pasos anteriores para llegar a "Variables de entorno", selecciona la variable PATH bajo "Variables del sistema" y haz clic en "Editar". Haz clic en "Nuevo" y añade el camino al directorio bin del JDK, como C:\Program Files\Java\jdk<version>\bin. macOS y Linux: Al igual que con JAVA_HOME, añade la siguiente línea al archivo de perfil de tu shell: export PATH=$JAVA_HOME/bin:$PATH. Guarda y cierra el archivo, y luego ejecuta source ~/.bash_profile (o el archivo correspondiente) para recargar la configuración. 4Accesibilidad java -version
+
+
+
+Sintaxis básica de Java Al adentrarnos en el mundo de Java, es esencial comenzar con una comprensión sólida de su sintaxis básica. La sintaxis de un lenguaje de programación es como su gramática, un conjunto de reglas que define cómo escribir instrucciones que la computadora puede entender y ejecutar. En este módulo, exploraremos los componentes fundamentales de la sintaxis de Java que formarán la base de todos tus programas Java. Estructura de un programa Java Cada programa en Java se construye alrededor de la idea de clases y objetos. Un programa Java típico puede contener una o varias clases, pero al menos debe tener una clase que contenga un método main(), el punto de entrada del programa. Componentes clave de un programa Java • Paquete (Package): Al inicio de un archivo Java, puedes encontrar una declaración de paquete que es opcional pero recomendada. Los paquetes ayudan a organizar el código y evitar conflictos de nombres. Por ejemplo, package com.miapp;. • Importaciones (Imports): Después de la declaración del paquete, puedes tener una o varias importaciones que permiten utilizar clases 19 y métodos definidos en otras partes del programa o en las bibliotecas de Java. Por ejemplo, import java.util.Scanner;. • Clase (Class): En Java, todo el código debe estar dentro de una clase. Una clase se define con la palabra clave class seguida del nombre de la clase. Por ejemplo, public class MiPrimeraClase { }. • Método Main: Dentro de la clase, debe haber un método main() para que el programa pueda ejecutarse. Este método es el punto de entrada del programa y su firma debe ser siempre public static void main(String[] args) { }. Ejemplo de estructura básica
+package com.miapp;
+// Declaración del paquete import java.util.Scanner;
+// Importación de la clase Scanner public class MiPrimeraClase {
+//Declaración de la clase public static void main(Stringl] args) { //Método main // Código que se ejecutará cuando el programa inicie System.out.println("¡Hola, mundo!");
+}
+}
+20 Detalles importantes • Bloques de código: Los bloques de código se definen mediante llaves { }. Todo el código del método main y otros métodos debe estar dentro de estas llaves. • Instrucciones: Cada instrucción en Java debe terminar con un punto y coma ;. Esto le indica al compilador que has terminado una instrucción y que puede pasar a la siguiente. • Sensibilidad a mayúsculas y minúsculas: Java es sensible a mayúsculas y minúsculas, lo que significa que MiPrimeraClase y miprimeraclase serían identificados como dos nombres diferentes. Comentarios en Java Los comentarios son líneas que el compilador ignora y se utilizan para agregar notas y explicaciones al código, haciéndolo más legible para humanos. Tipos de comentarios: • Comentarios de una sola línea: Comienzan con // y se extienden hasta el final de la línea. 6 • Comentarios de múltiples líneas: Comienzan con /* y terminan con */, y pueden abarcar varias líneas. 7 6Accesibilidad // Esto es un comentario de una sola línea 7Accesibilidad /* Esto es un comentario de múltiples líneas */ 21 • Comentarios de documentación (Javadoc): Comienzan con /** y terminan con */. Se utilizan para generar documentación externa del código. 8 Identificadores y palabras reservadas • Identificadores: Son los nombres que das a clases, métodos y variables en Java. Deben comenzar con una letra (A-Z o a-z), un signo de dólar ($), o un guion bajo (_), y después pueden contener cualquier combinación de letras, dígitos, $, y _. • Palabras reservadas: Java tiene un conjunto de palabras reservadas que tienen un significado especial para el compilador y no pueden usarse como identificadores. Ejemplos incluyen class, public, static, void, entre otros. Entender la estructura básica de un programa Java, cómo utilizar comentarios para mejorar la legibilidad del código, y las reglas para nombrar identificadores son pasos fundamentales para cualquier desarrollador de Java. A medida que te familiarices con estos conceptos, estarás bien equipado para adentrarte en aspectos más avanzados de la programación en Java.
+/** Este es un comentario de Javadoc */
+
+
+
+
+
+
+Declaración de variables: Sintaxis básica La declaración de una variable en Java sigue una sintaxis específica que incluye el tipo de dato, el nombre de la variable y opcionalmente, un valor inicial.  La forma general de declarar una variable en Java es: 1 Las variables con inicialización contienen un valor inicial mientras que las que no tienen inicialización se declaran vacías de algún valor. Convenciones de nomenclatura en Java En Java, es vital seguir ciertas convenciones de nomenclatura al nombrar variables para mantener el código claro, legible y libre de errores. Algunas de estas convenciones incluyen: • Utilizar nombres descriptivos que indiquen claramente el propósito de la variable. • Empezar con letra minúscula y usar camelCase para nombres compuestos (por ejemplo, numeroCuenta, saldoTotal). • Evitar el uso de nombres de variables que coincidan con palabras reservadas de Java (como int, double, class). Importancia en la programación Las variables son fundamentales en la programación porque permiten que los programas sean dinámicos y adaptables. Al utilizar variables, los desarrolladores pueden escribir código que procese diferentes entradas, realice cálculos y tome decisiones basadas en datos que pueden cambiar en tiempo de ejecución.
+tipo nombreVariable;
+// Declaración sin inicialización
+tipo nombreVariable = valor;
+// Declaración con inicialización
+
+
+
+
+En el corazón de cualquier programa Java yacen los datos que manipula. Para trabajar eficazmente con estos datos, es esencial comprender los tipos de datos disponibles en Java, cómo se clasifican y las diferencias fundamentales entre ellos. Este conocimiento permite a los programadores elegir el tipo de dato más adecuado para cada situación, optimizando así el uso de recursos y asegurando la precisión en el manejo de la información. Tipos de datos primitivos Java ofrece un conjunto de tipos de datos primitivos que son la base para la manipulación de valores simples como números enteros, números de punto f lotante, caracteres y valores booleanos.  Cada tipo primitivo tiene un tamaño y un rango fijos, y sirve para un propósito específico: • int: Para números enteros.  Ejemplo: int edad = 30; • double: Para números de punto flotante con doble precisión.  Ejemplo: double salario = 2999.99; • char: Para caracteres individuales.  Ejemplo: char letraInicial = 'A'; • boolean: Para valores verdadero o falso.  Ejemplo: boolean estaEncendido = true;
+
+Además de estos, Java también incluye tipos primitivos como byte, short, long y float para proporcionar más opciones en términos de tamaño y precisión según las necesidades del programa. Tipos de datos no primitivos o referenciados A diferencia de los tipos primitivos, los tipos de datos no primitivos o referenciados no almacenan valores directamente, sino referencias o direcciones de memoria donde se almacenan los datos.  Estos tipos incluyen clases, interfaces y arrays, y permiten trabajar con objetos y colecciones de datos más complejas: • String: Para cadenas de texto.  Ejemplo: String nombre = "Ana"; • Array: Para colecciones de datos del mismo tipo.  Ejemplo: int[] numeros = {1, 2, 3}; • Clases: Como Integer, Double, Character, Boolean y clases definidas por el usuario que pueden encapsular datos y comportamientos. Diferencias entre pipos primitivos y referenciados La principal diferencia entre los tipos primitivos y los referenciados radica en cómo Java trata y almacena los datos en la memoria: • Tipos primitivos: Representan valores simples y se almacenan directamente en la pila de memoria. Son rápidos y eficientes, pero carecen de la funcionalidad y flexibilidad de los objetos. • Tipos referenciados: Almacenan referencias a objetos en el montículo de memoria. Permiten trabajar con estructuras de datos más complejas y con métodos asociados, pero tienen un coste adicional en términos de gestión de memoria. 8
+
+
+
+Operadores aritméticos Los operadores aritméticos son utilizados para realizar operaciones matemáticas comunes: • + Suma: Une dos valores. • - Resta: Diferencia entre valores. • Multiplicación: Producto de valores. • / División: Cociente de valores. • % Módulo: Resto de una división. 2 2Accesibilidad int suma = 5 + 3; // 8 int resta = 5 - 3; // 2 int producto = 5 * 3; // 15 int cociente = 5 / 3; // 1 int resto = 5 % 3; // 2 10 Operadores de asignación Los operadores de asignación establecen o modifican el valor de una variable: • = Asigna un valor. • += Suma el valor derecho al valor de la variable y asigna el resultado. • -= Resta el valor derecho del valor de la variable y asigna el resultado. • *= Multiplica el valor de la variable por el valor derecho y asigna el resultado. • /= Divide el valor de la variable por el valor derecho y asigna el resultado 3
+int x = 10;
+// x ahora vale 10 x += 5;
+//x ahora es 15 x .= 3; // x ahora es 12 x *= 2;
+// x ahora vale 24 x /= 4; // x ahora vale 6
+11 Operadores de comparación Los operadores de comparación examinan la relación entre dos valores, resultando en un valor booleano (true o false): • == Igual a. • != No igual a. • > Mayor que. • < Menor que. • >= Mayor o igual a. • <= Menor o igual a. 4 Operadores lógicos Los operadores lógicos se utilizan para combinar múltiples condiciones booleanas: • && AND lógico: Verdadero si ambos operandos son verdaderos. • || OR lógico: Verdadero si al menos uno de los operandos es verdadero. • ! NOT lógico: Invierte el valor de una condición booleana.
+boolean esIgual = (5 == 5);
+// true boolean noEsIgual = (5 != 3);
+ // true boolean esMayor = (5 > 3); // true 5
+boolean resultadoAND = (5 > 3) && (8 > 6);
+//true boolean resultadoOR = (5 < 3) | | (8 > 6);
+// true boolean resultadoNOT = !(5 == 3);
+// true
+
+
+
+
+
+Trabajando con variables y tipos de datos Comprender cómo trabajar con variables y tipos de datos es esencial para cualquier desarrollador de Java. Este módulo construye sobre los fundamentos de variables y tipos de datos presentados anteriormente, enfocándose en su inicialización, uso práctico y la forma en que interactúan en operaciones comunes. La habilidad para manejar eficazmente variables y tipos de datos es crucial para resolver problemas y construir lógicas complejas en tus programas. Inicialización y uso de variables La inicialización de una variable en Java es el proceso de asignarle un valor por primera vez. Es importante destacar que las variables en Java que no son inicializadas, especialmente las variables locales, pueden llevar a errores de compilación, ya que Java no permite el uso de variables locales no inicializadas.
+int edad;
+// Declaración de una variable sin inicialización
+edad = 30; // Inicialización posterior de la variable 14 En el caso de variables de instancia (variables de objeto) y variables de clase (variables estáticas), si no se inicializan explícitamente, Java les asigna un valor predeterminado (por ejemplo, 0 para tipos numéricos, false para booleanos y null para objetos). Ejemplo: • Operaciones matemáticas: Las variables permiten realizar y almacenar los resultados de operaciones matemáticas. 7 • Manipulación de textos: Las variables de tipo String se utilizan para almacenar y manipular cadenas de texto. 8
+int a = 10;
+// Variable inicializada int b;
+// Variable declarada pero no inicializada b = 5;
+// Inicialización de b int suma = a + b; // Resultado 15
+String primerNombre = “John”;
+// Variable inicializada String apellido;
+// Variable no inicializada apellido = "Doe";
+// Inicialización de ‘apellido’ String nombreCompleto = primerNombre + “ “ + apellido;
+//Concatenación de cadenas 15
+
+
+
+
+
+Estructuras condicionales
+Las estructuras condicionales son herramientas esenciales en la programación que nos permiten controlar el flujo de ejecución de nuestros programas. Al tomar decisiones basadas en condiciones booleanas, podemos determinar qué bloques de código se ejecutan y cuáles no.
+
+Vamos a analizar las estructuras condicionales if-else y switch, fundamentales para agregar dinamismo y lógica a tus aplicaciones Java.
+
+Sentencia if-elseSentencia switch
+La sentencia if-else es una de las estructuras de control más básicas y fundamentales en Java. Permite ejecutar un bloque de código si una condición específica es verdadera, y opcionalmente, otro bloque si la condición es falsa. Veamos un ejemplo:
+
+int temperatura = 25;
+
+
+
+if (temperatura > 30) {
+
+System.out.println("Hace calor afuera.”);
+
+} else {
+
+System.out.println("La temperatura es agradable.”);
+
+}
+
+En este ejemplo, el programa evalúa si la temperatura es mayor a 30. Si es verdadero, imprime "Hace calor afuera"; de lo contrario, imprime "La temperatura es agradable".
+
+¿Cuándo usar switch en lugar de múltiples if-else?
+El uso de switch es preferible cuando se comparan múltiples posibles condiciones de una misma variable y estas condiciones son valores discretos. Hace que el código sea más limpio, más legible y generalmente más eficiente que una larga cadena de if-else. Sin embargo, si las condiciones son complejas o no se basan en una sola variable, las sentencias if-else pueden ser más apropiadas.
+
+
+Dominar las estructuras condicionales if-else y switch te permitirá escribir programas que pueden tomar decisiones y responder de manera diferente según las entradas y los datos procesados. Experimenta con estos ejemplos y trata de crear tus propias condiciones para familiarizarte más con cómo funcionan estas estructuras en Java.
+
+Bucles o ciclos
+Los bucles o ciclos son estructuras de control fundamentales que permiten repetir un bloque de código múltiples veces. Son esenciales para automatizar tareas repetitivas y manejar colecciones de datos, como arrays y listas.
+
+Vamos a explorar los diferentes tipos de bucles en Java y cómo pueden aplicarse para simplificar y potenciar tus programas.
+
+Bucle for
+El bucle for es ideal para cuando conoces de antemano el número de veces que deseas que se repita un bloque de código. Es comúnmente usado para recorrer arrays y colecciones. Veamos un ejemplo:
+
+for (int i = 0; i < 5; i++) {
+
+System.out,println(“Interación número: “ + i);
+
+}
+
+Aquí se imprimirá cinco veces el mensaje, mostrando el número de iteración actual. La variable i se incrementa en cada iteración hasta que la condición i < 5 ya no se cumple.
+
+◄1 2 3 4►
+Los bucles son herramientas poderosas que te permiten escribir código eficiente y conciso. Cada tipo de bucle tiene sus propios casos de uso óptimos, y aprender a elegir el adecuado para cada situación es una habilidad valiosa en la programación. Te animamos a practicar con estos ejemplos y a experimentar con bucles en tus propios programas para familiarizarte más con su funcionamiento en Java.
+
+
+
+
+Bucle while
+Este bucle repite un bloque de código mientras una condición específica sea verdadera. Es útil cuando no sabes cuántas veces necesitas repetir el bloque de código. Por ejemplo:
+
+int i = 0;
+
+do {
+
+System.out.println("Iteración número: “ + i;
+
+i++;
+
+} while (i < 5);
+
+Este código hará lo mismo que el ejemplo anterior del bucle for, pero utilizando un bucle while.
+
+
+Bucle do-while
+Es similar al bucle while, pero garantiza que el bloque de código se ejecute al menos una vez, ya que la condición se verifica al final de la iteración. Veamos un ejemplo de bucle do-while:
+
+int i = 0;
+
+do {
+
+    System.out.println("Iteración número: " + i);
+
+    i++;
+
+} while (i < 5);
+
+Aunque la estructura es similar al bucle while, el bucle do-while asegura que el bloque de código se ejecute primero antes de verificar la condición por lo que nos aseguramos de que el código se ejecute por lo menos una vez.
+
+
+
+
+Bucle for-each
+El bucle for-each, introducido en Java 5, es una forma simplificada de iterar sobre elementos de arrays y colecciones sin necesidad de usar un contador o índice. Analiza este ejemplo de bucle for-each:
+
+String[] frutas = {'Manzana", "Banana", "Cereza"};
+
+
+
+for (String fruta : frutas) {
+
+System.out .println(fruta);
+
+}
+
+Este ejemplo recorre el array frutas e imprime cada elemento. La variable fruta toma sucesivamente el valor de cada elemento del array, facilitando la iteración.
+
+
+
+
+
+sentencia if-else La sentencia if-else es una de las estructuras de control más básicas y fundamentales en Java. Permite ejecutar un bloque de código si una condición específica es verdadera, y opcionalmente, otro bloque si la condición es falsa. 1 En este ejemplo, el programa evalúa si la temperatura es mayor a 30. Si es verdadero, imprime "Hace calor afuera"; de lo contrario, imprime "La temperatura es agradable"
+int temperatura = 25;
+if (temperatura > 30) { System.out.println("Hace calor afuera.”);
+}
+else {
+System.out.println("La temperatura es agradable.”);
+}
+
+
+
+entencia switch La sentencia switch ofrece una manera de manejar múltiples casos basados en el valor de una sola variable. Es particularmente útil cuando tienes varias condiciones que dependen del mismo valor y deseas evitar múltiples sentencias if-else anidadas, lo que puede hacer que el código sea difícil de leer y mantener. Ejemplo básico de switch:
+int dia = 3; switch (dia) {
+case 1:
+System.out .println("Lunes");
+break; case 2:
+System.out .println(“Martes”);
+break; case 3:
+System.out .println(“Miercoles”);
+break;
+//Puedes agregar más casos aquí default:
+System.out .println(“Otro día de la semana”);
+}
+
+
+
+Bucle for El bucle for es ideal para cuando conoces de antemano el número de veces que deseas que se repita un bloque de código. Es comúnmente usado para recorrer arrays y colecciones. Ejemplo de bucle for:
+for (int i = 0; i < 5; i++)
+{
+System.out,println(“Interación número: “ + i);
+}
+
+
+ucle while y do-while • Bucle while:  Este bucle repite un bloque de código mientras una condición específica sea verdadera. Es útil cuando no sabes cuántas veces necesitas repetir el bloque de código. Ejemplo de bucle while: 4 Este código hará lo mismo que el ejemplo anterior del bucle for, pero utilizando un bucle while.
+int i = 0; while (i < 5) {
+System.out.println("Iteración número: “ + i); i++;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bucle for-each
+El bucle for-each, introducido en Java 5, es una forma simplificada de iterar sobre elementos de arrays y colecciones sin necesidad de usar un contador o índice. Analiza este ejemplo de bucle for-each:
+
+String[] frutas = {'Manzana", "Banana", "Cereza"};
+
+
+
+for (String fruta : frutas) {
+
+System.out .println(fruta);
+
+}
+
+Este ejemplo recorre el array frutas e imprime cada elemento. La variable fruta toma sucesivamente el valor de cada elemento del array, facilitando la iteración.
+
+
+
+
+
+
+ucle do-while:  Similar al bucle while, pero garantiza que el bloque de código se ejecute al menos una vez, ya que la condición se verifica al final de la iteración. Ejemplo de bucle do-while: 5 Aunque la estructura es similar al bucle while, el bucle do-while asegura que el bloque de código se ejecute primero antes de verificar la condición por lo que nos aseguramos de que el código se ejecute por lo menos una vez.
+int i = 0; do {
+System.out.println("Iteración número: “ + i);
+i++;
+}
+while (i < 5)
+
+
+
+ucle for-each El bucle for-each, introducido en Java 5, es una forma simplificada de iterar sobre elementos de arrays y colecciones sin necesidad de usar un contador o índice. Ejemplo de bucle for-each: 6 Este ejemplo recorre el array frutas e imprime cada elemento. La variable fruta toma sucesivamente el valor de cada elemento del array, facilitando la iteración. Los bucles son herramientas poderosas que te permiten escribir código eficiente y conciso. Cada tipo de bucle tiene sus propios casos de uso óptimos, y aprender a elegir el adecuado para cada situación es una habilidad valiosa en la programación. Te animamos a practicar con estos ejemplos y a experimentar con bucles en tus propios programas para familiarizarte más con su funcionamiento en Java.
+String[] frutas = {'Manzana", "Banana", "Cereza"};
+for (String fruta : frutas) {
+System.out .println(fruta);
+}
+
+entencia break:  Esta sentencia se utiliza para salir de un bucle antes de que se haya completado su condición natural de terminación. Es particularmente útil en situaciones donde, después de una evaluación específica, se determina que no es necesario continuar con el resto de las iteraciones del bucle. Ejemplo de uso de break: 7 En este ejemplo, el bucle se interrumpe prematuramente cuando i alcanza el valor de 5, deteniendo la ejecución del bucle y continuando con el flujo de ejecución del programa después del bucle.
+for (int i =0; i < 10; i++) {
+if (i == 5) {
+break; // Sale del blucle cuando i es igual a 5
+}
+System.out.println("i: “ + i); }
+// Este Código imprime I mientras el valor va de 0 a 4 y luego se ejecuta la sentencia break y se sale del bucle
+
+
+
+entencia continue:  A diferencia de break, la sentencia continue no termina la ejecución del bucle por completo. En su lugar, salta el resto del código dentro del bucle para la iteración actual y continúa con la siguiente iteración. Ejemplo de uso de continue: 8 En este caso, continue se utiliza para saltar las iteraciones del bucle donde i es un número par, imprimiendo solo los números impares. Las sentencias break y continue ofrecen un control granular sobre el flujo de ejecución dentro de los bucles, permitiéndote optimizar la lógica de tus programas y manejar casos especiales de manera efectiva. Es importante utilizar estas herramientas con precaución para mantener la claridad y legibilidad del código. Practica con estos ejemplos y explora diferentes situaciones donde break y continue puedan ser útiles en tus propios programas Java.
+for (int i =0; i < 10; i++) {
+if (i % 2 == 0) {
+continue;
+// Salta las iteraciones donde i es un número par }
+System.out.println("i: “ + i);
+}
+// Este Código imprime solo los números impares que hay entre 0 y 9
+
+
+Declaración de la función
+Aquí se especifica el nombre de la función, los parámetros que recibe (si los hay), y el tipo de dato que devuelve. La sintaxis general es:
+
+tipoRetorno nonbrcFuncion(tipoParam1 nombreParam1, tipoParam2 nombreParam2, ...) {
+
+
+Cuerpo de la función
+Es el bloque de código entre llaves {} que define las instrucciones que la función ejecutará cuando sea invocada. Este bloque puede contener declaraciones de variables, bucles, condicionales y otras llamadas a funciones.
+
+
+
+Al final de la función, se puede retornar un valor usando la sentencia return. El tipo de este valor debe coincidir con el tipoRetorno especificado en la declaración de la función. Si la función no devuelve ningún valor, se utiliza void.
+
+
+
+Paso 1: Definir la función
+Primero, definimos la función calcularSuma que utiliza dos parámetros numero1 y numero2, ambos de tipo int (número entero). La función también especificará un tipo de retorno, que en este caso es también int, ya que esperamos que devuelva la suma de los dos números.
+
+La visión general es esta:
+
+public static int calcularSuma(int mumero1, int muero2) {
+
+int resultado = numero1 + numero2;
+
+return resultado;
+
+}
+
+◄1 2►
+La sintaxis para llamar una función es sencilla: simplemente usas el nombre de la función seguido de los argumentos entre paréntesis (si la función requiere argumentos).
+
+
+Paso 2: Llamar o invocar la función
+Una vez definida la función, podemos llamarla desde cualquier parte de nuestro programa, pasando los argumentos requeridos. Por ejemplo, si queremos sumar los números 5 y 7, podemos hacer lo siguiente:
+
+int suma = calcularSuma(5, 7);
+
+System.out.println("La suma de 5 y 7 es: “ + suma);
+
+En este fragmento de código, la función calcularSuma es llamada con 5 y 7 como argumentos para numero1 y numero2, respectivamente. La función ejecuta su lógica interna (suma los números) y devuelve el resultado, que se almacena en la variable suma. Luego, imprimimos el resultado en la consola.
+
+
+
+
+ejemplo básico Para ilustrar cómo funciona un Servlet, consideremos un ejemplo simple que genera una página HTML con un mensaje de bienvenida.
+import javax.servlet.*;
+import javax.servlet.http.*;
+import java.io.*; public class SimpleServlet extends HttpServlet {
+public void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+response.setContentType("text/html");
+PrintWriter out = response.getWriter();
+out.println('"<html><body>");
+out.println("<h1>Hello, world!</h1>");
+out.println("</body></html>");
+}
+}
+
+
+este código de Servlet en Java se puede dividir en cuatro partes principales para facilitar su comprensión: 1. Importaciones: 2 Estas líneas importan los paquetes necesarios para utilizar la funcionalidad de los Servlets y la entrada/salida de Java: • Los dos primeros importan clases de Servlet y HTTP para manejar solicitudes y respuestas web,  • mientras que el último importa clases para entrada/salida, como PrintWriter. No siempre es necesario importar exactamente estos tres paquetes para trabajar con un Servlet en Java, pero son comunes y esenciales para la mayoría de los Servlets básicos. La necesidad de importar paquetes específicos depende de las funcionalidades que el Servlet va a utilizar. Los tres paquetes importados en el ejemplo proporcionan las funcionalidades básicas requeridas para desarrollar un Servlet simple.
+import javax.servlet.*;
+import javax.servlet.http.*;
+import java.io.*;
+
+
+. Declaración de la Clase: 3 Esta línea define la clase SimpleServlet que extiende HttpServlet. Al extender HttpServlet, SimpleServlet hereda métodos para manejar solicitudes y respuestas HTTP, lo que le permite funcionar como un Servlet. En otras palabras, esta línea de código crea una nueva clase que puedes usar para escribir tu propio código que maneje solicitudes web, y le dice a Java que esta clase es un Servlet al extender la funcionalidad de HttpServlet. 3. Método doGet: 3.1. Este método es una implementación del método doGet de la clase HttpServlet. Se invoca automáticamente cuando el Servlet recibe una solicitud GET HTTP. Las excepciones ServletException e IOException se lanzan para manejar posibles errores. 4 En palabras más simples, estas líneas definen un método que se ejecutará cuando tu Servlet reciba una solicitud HTTP GET. Dentro de este método, puedes escribir el código para generar y enviar la respuesta al cliente que hizo la solicitud.
+public class SimpleServlet extends HttpServlet
+{
+public void doGet(HttpServletRequest request, HttpServletResponse response)
+throws ServletException, IOException
+{
+
+.2. Esta línea establece el tipo de contenido de la respuesta a "text/html", indicando que la respuesta será HTML. 5 Este código le dice al servidor web que el tipo de contenido (o tipo de datos) que se enviará de vuelta al navegador o cliente como respuesta es HTML. En otras palabras, cuando el servidor envía la respuesta al navegador, el navegador entenderá que lo que recibe es una página web escrita en HTML y la mostrará adecuadamente. 3.3. Obtiene un objeto PrintWriter de la respuesta, que se utiliza para enviar contenido al cliente. 6 Este código crea una herramienta especial llamada PrintWriter que se utiliza para escribir o enviar datos de vuelta al navegador o al cliente que hizo la solicitud. La parte response.getWriter() prepara la respuesta para que podamos añadir contenido a ella, y PrintWriter out es como un lápiz que usamos para escribir esa respuesta. En este caso, lo que escribamos con este "lápiz" se enviará al navegador como parte de la página web.  response.setContentType("text/html");
+PrintWriter out = response.getWriter();
+
+
+
+.4. Estas líneas utilizan el objeto PrintWriter para escribir un documento HTML básico en la respuesta, que incluye un encabezado <h1> con el texto “Hello, ¡World!". 7 ¡Con estas líneas estás creando una página web muy simple que solo muestra el mensaje “Hello, World!" en un título grande. 4. Cierre de la Clase: 8 Esta llave cierra la clase SimpleServlet, finalizando la definición del Servlet. En resumen, cada parte del código tiene un propósito específico, desde importar las clases necesarias hasta definir cómo se manejarán las solicitudes GET HTTP, culminando con la generación de una página HTML simple como respuesta.
+out.println('"<html><body>");
+out.println("<h1>Hello, world!</h1>");
+out.println("</body></html>");
+}
+}
+
+
+
+jemplo básico de JSP Imagina que queremos mostrar un simple "Hola Mundo" en una página web dinámica. En JSP, esto podría verse así: 9 10 Este ejemplo ilustra cómo JSP nos permite escribir directamente en HTML y, al mismo tiempo, usar código Java para dinamizar el contenido. Aquí, la página responderá con un cordial saludo, demostrando cómo se pueden entrelazar el marcado estándar y la lógica dinámica de manera sencilla y efectiva.
+ <!DOCTYPE html>
+ <html>
+ <head>
+ <title»Hola Mundo JSP </title>
+ </head>
+ <body>
+<%
+ out.println("Hola, Mundo desde JSP!");
+ %>
+ </body>
+  </html>
+
+
+or ejemplo, el Servlet podría incluir algo como esto: 11 Este código está en un Servlet y hace lo siguiente de manera sencilla: • request.setAttribute("mensaje", "¡Hola, Mundo desde Servlet!");: Imagina que tienes un mensaje especial que quieres compartir, y lo guardas en una caja llamada "mensaje". Esta caja se envía junto con la solicitud para que quien reciba la solicitud pueda ver lo que hay dentro. • RequestDispatcher dispatcher getServletContext().getRequestDispatcher("/saludo.jsp");: = Ahora, imagina que necesitas enviar tu mensaje a una página específica llamada "saludo.jsp". Para hacerlo, usas un mensajero especial llamado RequestDispatcher. Le dices al mensajero exactamente a dónde llevar tu mensaje. • dispatcher.forward(request, response);: Finalmente, le dices al mensajero, "Por favor, lleva esta solicitud y mi mensaje a la página 'saludo.jsp'". El mensajero toma la solicitud y el mensaje y se asegura de que lleguen a su destino. Cuando la página "saludo.jsp" recibe el mensaje, puede mostrar el contenido de la caja "mensaje" a quien esté viendo la página.
+request.setAttribute("mensaje”, "iHola, Mundo desde Servlet!");
+RequestDispatcher dispatcher = getServletContext().getRequestDispatcher("/saludo. jsp”);
+dispatcher.forward(request, response);
+
+
+Mientras que el JSP correspondiente (saludo.jsp) podría lucir así: 12 Este código es una página JSP (JavaServer Pages) que crea una página web sencilla con un mensaje de saludo. Aquí está lo que hace cada parte: • <!DOCTYPE html>: Esta línea indica al navegador que el documento es una página HTML5. • <html>: Esta etiqueta abre el documento HTML, y todo el contenido de la página estará dentro de esta etiqueta y su etiqueta de cierre </html>. • <head>: Dentro de esta sección, se encuentra la etiqueta <title>, que establece el título de la página web visible en la pestaña del navegador. En este caso, el título es "Saludo". • <body>: Esta sección contiene el cuerpo de la página web, donde se muestra el contenido visible para el usuario. • <h1><%= request.getAttribute("mensaje") %></h1>: Esta línea es muy importante. Está usando una expresión JSP <%= %> para incrustar código Java dentro del HTML. Lo que hace es obtener un atributo llamado "mensaje" del objeto request (que es una solicitud HTTP que llegó al servidor). Este atributo "mensaje" se habría establecido 12
+<!DOCTYPE html>
+<html>
+<head>
+<title>Saludo</title>
+</head>
+<body>
+<h1><%= request .getAttribute("mensaje") %>
+</h1>
+</body>
+</html>
+
+4 El patrón de diseño Modelo-Vista-Controlador (MVC) es una arquitectura de software que separa una aplicación en tres componentes principales: el modelo, la vista y el controlador. Este patrón se utiliza para organizar el código de manera que separe la lógica de negocio de la interfaz de usuario, facilitando así la gestión, mantenimiento y escalabilidad de la aplicación. Aquí está una descripción básica de cada componente: • Modelo: Representa la lógica de negocio y los datos. El modelo se encarga de acceder al almacenamiento de datos (como una base de datos) y define las reglas de negocio para cómo se manipulan y transforman esos datos. • Vista: Se encarga de la presentación de la información, es decir, todo lo que el usuario puede ver en pantalla. La vista recoge los datos del modelo y los muestra al usuario, pero no realiza ninguna operación de lógica de negocio. • Controlador: Actúa como intermediario entre el modelo y la vista. El controlador recibe las entradas del usuario (por ejemplo, clics del ratón, entradas del teclado), las procesa (posiblemente modificando el modelo como resultado) y actualiza la vista para reflejar cualquier cambio en los datos. El uso del patrón MVC permite que los desarrolladores modifiquen o extiendan la lógica de negocio sin tener que hacer cambios en la vista, y viceversa. Esto no solo facilita la separación de responsabilidades y mejora la organización del código, sino que también promueve el desarrollo paralelo y mejora la capacidad de realizar pruebas unitarias en cada componente de manera aislada. 

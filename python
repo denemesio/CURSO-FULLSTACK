@@ -1,0 +1,509 @@
+PYTHON
+
+
+Comencemos con lo básico: tu primer script Python. Este primer paso te introduce en el proceso de codificación y ejecución, que es fundamental para cualquier programador. Aquí está el script más sencillo que puedes escribir en Python:
+
+print(“Hola, mundo”)
+
+Para ejecutar este script, normalmente necesitarías tener Python instalado en tu ordenador y usar un editor de texto o un IDE. Recuerda que, si prefieres no instalar nada aún, hay varias plataformas en línea como Repl.it, PythonAnywhere, o Google Colab que te permiten escribir y ejecutar código Python directamente desde tu navegador. Son herramientas excepcionales para experimentar y probar tus primeros scripts sin complicaciones.
+
+nombre = “Mundo”
+
+print(“Hola, “, nombre)
+
+Ejemplo de indentación
+Veamos un ejemplo:
+
+If 5>2:
+
+print("Cinco es mayor que dos")
+
+En este caso, la indentación antes de print() indica que esta línea de código es parte del bloque de código que se ejecutará si la condición 5 > 2 es verdadera. Si omites la indentación, Python te dará un error, ya que espera que definas el bloque de código de manera clara.
+
+
+En Python, una variable se puede definir y asignar un valor en una sola línea, sin necesidad de declarar explícitamente su tipo. Python infiere el tipo de dato de la variable basándose en el valor asignado.
+
+Ejemplo de variable
+Por ejemplo:
+
+mi_variable = “Bienvenido a Python”
+
+Aquí, mi_variable es una variable a la cual se le asigna el valor de la cadena "Bienvenido a Python". Puedes cambiar el valor de la variable en cualquier momento y Python actualizará el tipo de dato si es necesario.
+
+
+
+
+print("Hello, World!")
+nombre = “Mundo” print(“Hola, “, nombre)
+
+
+# Este es un comentario en Python print(“Los comentarios son ignorados por el intérprete”)
+
+# Esto es un comentario en Python print(“¡Hola mundo!”)
+
+If 5>2: print("Cinco es mayor que dos")
+
+mi_variable = “Bienvenido a Python”
+
+
+
+Ejemplo de variables
+Veamos algunos ejemplos para ilustrar estos conceptos:
+
+nombre = “Alice”  # Asigna la cadena “Alice” a la variable “nombre”
+
+edad = 25 # Asigna el número 25 a la variable “edad”
+
+es_estudiante = true # Asigna el valor booleano “true” a la variable “es_estudiante”
+
+En estos ejemplos, hemos creado variables para almacenar una cadena de texto, un número y un valor booleano.
+
+
+Operadores en Python
+A continuación, vamos a conocer los diferentes tipos de operadores en Python y aprender cómo usarlos eficazmente en tus programas.
+
+◄1 2 3 4 ►
+Operadores aritméticos
+Son los matemáticos más básicos que conoces. Permiten realizar operaciones como suma (+), resta (-), multiplicación (*), y división (/).
+
+Python también incluye:
+
+el operador módulo (%) para obtener el resto de una división,
+el operador de potencia (**) para calcular potencias y
+el operador de división entera (//) que devuelve el resultado de la división sin la parte fraccionaria.
+
+
+◄1 2 3 4 ►
+Operadores de asignación
+Estos operadores se utilizan para asignar valores a las variables. El más simple es el operador igual (=), pero también existen operadores compuestos que combinan la asignación con operaciones aritméticas, como += para sumar y asignar, -= para restar y asignar, entre otros. Estos operadores facilitan la escritura de código limpio y conciso.
+
+
+
+◄1 2 3 4 ►
+Operadores de comparación
+Estos operadores comparan dos valores y devuelven un valor booleano (true o false). Incluyen:
+
+igualdad (==),
+desigualdad (!=),
+mayor que (>),
+menor que (<),
+mayor o igual que (>=)
+y menor o igual que (<=).
+Son fundamentales en las estructuras de control para tomar decisiones.
+
+
+
+n estos ejemplos, hemos creado variables para almacenar una cadena de texto, un número y un valor booleano.  Las variables en Python son dinámicas, lo que significa que el tipo de datos que pueden almacenar puede cambiar a lo largo del tiempo, haciendo que Python sea un lenguaje muy flexible y fácil de usar.  1Accesibilidad nombre = “Alice”  # Asigna la cadena “Alice” a la variable “nombre” edad = 25 # Asigna el número 25 a la variable “edad” es_estudiante = true # Asigna el valor booleano “true” a la variable “es_estudiante” 5
+
+
+
+Datos primitivos Comencemos explorando los tipos de datos primitivos, los bloques de construcción básicos: • int: Representa números enteros, como 42 o -5. • float: Utilizado para números decimales o de punto flotante, como 3.14 o -0.001. • str: Para cadenas de texto, definidas entre comillas, como “Hola, ¡mundo!". • bool: Representa valores booleanos, True (Verdadero) o False (Falso), útiles para operaciones lógicas y de control. Datos compuestos Python también ofrece tipos de datos compuestos, que permiten agrupar múltiples valores: • Listas: Colecciones ordenadas y modificables de elementos, definidas con corchetes. Por ejemplo, [1, 2, 3, "manzana"].
+
+• Tuplas: Colecciones ordenadas e inmutables de elementos, definidas con paréntesis. Ideal para datos que no deben cambiar, como ("rojo", "verde", "azul"). • Diccionarios: Colecciones no ordenadas de pares clave-valor, definidas con llaves. Facilitan la búsqueda de valores mediante claves únicas, como {"nombre": "Alice", "edad": 25}. • Conjuntos: Colecciones no ordenadas y sin elementos duplicados, ideales para operaciones matemáticas de conjuntos, definidas con {} o set(). La elección del tipo de dato adecuado depende de la tarea específica que estés realizando. Por ejemplo, para almacenar una secuencia de caracteres, usarías un str, mientras que para mantener un registro ordenado de elementos que puedan cambiar a lo largo del tiempo, optarías por una lista
+
+Operadores aritméticos:  Son los matemáticos más básicos que conoces. Permiten realizar operaciones como suma (+), resta (-), multiplicación (*), y división (/).  Python también incluye el operador módulo (%) para obtener el resto de una división, el operador de potencia (**) para calcular potencias, y el operador de división entera (//) que devuelve el resultado de la división sin la parte fraccionaria. Operadores de asignación:  Estos operadores se utilizan para asignar valores a las variables. El más simple es el operador igual (=), pero también existen operadores compuestos que combinan la asignación con operaciones aritméticas, como += para sumar y asignar, -= para restar y asignar, entre otros. Facilitan la escritura de código limpio y conciso.
+
+
+
+Operadores de comparación:  Estos operadores comparan dos valores y devuelven un valor booleano (True o False). Incluyen igualdad (==), desigualdad (!=), mayor que (>), menor que (<), mayor o igual que (>=), y menor o igual que (<=). Son fundamentales en las estructuras de control para tomar decisiones. Operadores lógicos: Python incluye tres operadores lógicos fundamentales: and, or, y not. Estos operadores se utilizan para combinar condiciones booleanas y son esenciales para construir expresiones lógicas complejas. Cada uno de estos operadores juega un papel vital en la construcción de la lógica de un programa. Por ejemplo, puedes usar operadores aritméticos para calcular el total de una compra, operadores de comparación para verificar si un usuario ha ingresado la contraseña correcta, y operadores lógicos para determinar si se cumplen varias condiciones para ejecutar una acción. 9
+
+
+Funciones integradas para la conversión Python proporciona varias funciones integradas que hacen que la conversión de tipos sea pan comido: • int(): Convierte un valor a un entero. Útil para operaciones que requieren números enteros, como contar o iterar.
+• float(): Transforma un valor en un número de punto flotante. Esencial para cálculos que involucran decimales. • str(): Convierte cualquier valor a una cadena de texto. Ideal para combinar texto con valores numéricos en mensajes o para la entrada/salida de datos. Cómo y cuándo convertir La conversión de tipos se realiza cuando necesitas realizar una operación específica que requiere un tipo de dato diferente al original. Por ejemplo, al recibir entrada de un usuario (siempre como str) que necesitas utilizar en una operación matemática, o cuando quieres combinar números con texto para mostrar un mensaje.
+
+
+
+Al sumergirnos en el vasto océano de la programación en Python, es esencial no solo navegar con destreza sino también hacerlo con prudencia.  Este módulo está diseñado como un faro que guía a los principiantes en Python hacia prácticas seguras y eficientes, esenciales para escribir código que no solo funcione bien, sino que también sea legible, mantenible y, sobre todo, elegante. La piedra angular de un buen código: variables y tipos de datos Las variables son los cimientos sobre los que se construyen los programas. Nombrarlas de manera clara y utilizar los tipos de datos adecuados no solo facilita la comprensión del código, sino que también previene errores difíciles de rastrear. Por ejemplo, usar nombres descriptivos como contador_de_días en lugar de cnt o d puede marcar una gran diferencia en la legibilidad. Navegando con cuidado: operadores y conversiones Los operadores son las herramientas que nos permiten realizar operaciones matemáticas, lógicas y de comparación. Sin embargo, su uso incorrecto puede llevar a resultados inesperados. Es crucial entender la precedencia de los operadores y utilizar paréntesis para clarificar las operaciones. 12 La conversión de tipos, aunque poderosa, debe usarse con prudencia. Convertir datos sin necesidad o de manera incorrecta puede llevar a errores o comportamientos inesperados. Es fundamental comprender cuándo y cómo realizar conversiones para mantener la integridad de los datos. Recomendaciones clave: • Claridad, ante todo: Usa nombres de variables y funciones que reflejen su propósito. • Menos, es más: Evita la sobreutilización de conversiones de tipos y operadores complejos. La simplicidad suele ser la mejor solución. • Prevención de errores: Utiliza herramientas de análisis de código y pruebas para identificar y corregir errores antes de que se conviertan en problemas mayores. 13
+
+
+Estructuras condicionales
+En el camino hacia la maestría en Python, las estructuras condicionales son una herramienta esencial para tomar decisiones dentro de nuestros programas. Estas estructuras nos permiten ejecutar bloques de código específicos en función de ciertas condiciones, agregando dinamismo y flexibilidad a nuestras soluciones. Veamos cuáles son:
+
+Sentencia if
+La sentencia if nos permite ejecutar un bloque de código solo si se cumple una condición específica. Por ejemplo, podemos verificar si un número es positivo antes de realizar una operación. La sintaxis básica es simple, pero poderosa:
+
+if condicion:
+
+# Bloque de código que se ejecuta si la condición se cumple
+
+Un ejemplo práctico podría ser verificar si un usuario es mayor de edad:
+
+edad = 18
+
+if edad >= 18:
+
+print("Eres mayor de edad)
+
+
+
+En el camino hacia la maestría en Python, las estructuras condicionales son una herramienta esencial para tomar decisiones dentro de nuestros programas. Estas estructuras nos permiten ejecutar bloques de código específicos en función de ciertas condiciones, agregando dinamismo y flexibilidad a nuestras soluciones. Veamos cuáles son:
+
+Sentencia else y elif
+Mientras que if nos permite ejecutar un bloque de código cuando se cumple una condición, else se utiliza para ejecutar un bloque de código cuando la condición if no se cumple. Además, elif (una contracción de "else if") nos permite verificar múltiples condiciones de forma secuencial. Veamos:
+
+if condicion1:
+
+               # Bloque que se ejecuta si la condicion1 es verdadera
+
+elif condicion2
+
+               # Bloque de código que se ejecuta si la condición2 es verdadera
+
+else:
+
+               # Bloque que se ejecuta si ninguna de las condiciones anteriores se cumple
+
+Un ejemplo de uso podría ser clasificar una calificación:
+
+calificacion = 85
+
+if calificacion >= 90:
+
+print("Excelente")
+
+elif calificacion >= 70:
+
+print(*Bueno")
+
+else:
+
+print("Necesitas mejorar”)
+
+◄
+
+Bucles o ciclos
+Los bucles o ciclos son herramientas que nos permiten repetir acciones de manera eficiente. Vamos a conocerlos:
+
+Bucle for
+En Python, el bucle for se utiliza principalmente para iterar sobre secuencias (como listas, tuplas, diccionarios o rangos). Nos permite ejecutar un bloque de código para cada elemento de la secuencia. Por ejemplo, podemos imprimir cada elemento de una lista:
+
+frutas = ["manzana”, "banana”, “cereza”]
+
+for fruta in frutas:
+
+print(fruta)
+
+También podemos usar for con la función range() para generar secuencias numéricas y repetir acciones un número específico de veces:
+
+for i in rango(5):  # Esto repetirá el bloque de código 5 veces
+
+print("Python es incredible”)
+
+
+Bucle while
+El bucle while repite un bloque de código mientras una condición específica sea verdadera. Es útil cuando no sabemos de antemano cuántas veces necesitamos repetir la acción. Un ejemplo sencillo sería contar hasta un número determinado:
+
+contador = 1
+
+while contador <= 5:
+
+print(contador)
+
+contador += 1
+
+Este bucle imprimirá los números del 1 al 5 y luego terminará, ya que incrementamos el contador en cada iteración y eventualmente la condición contador <= 5 ya no se cumplirá.
+
+
+• Sentencia if:  La sentencia if es la piedra angular de las estructuras condicionales. Nos permite ejecutar un bloque de código solo si se cumple una condición específica. Por ejemplo, podemos verificar si un número es positivo antes de realizar una operación. La sintaxis básica es simple, pero poderosa: 1 1Accesibilidad if condicion: # Bloque de código que se ejecuta si la condición se cumple
+
+
+ Sentencia else y elif:  Mientras que if nos permite ejecutar un bloque de código cuando se cumple una condición, else se utiliza para ejecutar un bloque de código cuando la condición if no se cumple. Además, elif (una contracción de "else if") nos permite verificar múltiples condiciones de forma secuencial. 3 2Accesibilidad edad = 18 if edad >= 18: print("Eres mayor de edad) 3Accesibilidad if condicion1: # Bloque que se ejecuta si la condicion1 es verdadera elif condicion2 # Bloque de código que se ejecuta si la condición2 es verdadera else: # Bloque que se ejecuta si ninguna de las condiciones anteriores se cumple
+
+Las estructuras condicionales son una parte fundamental de cualquier lenguaje de programación y te proporcionarán una base sólida para crear programas más complejos y útiles. A medida que avanzamos, recuerda que la práctica constante es clave para el dominio de estos conceptos. 4Accesibilidad calificacion = 85 if calificacion >= 90: print("Excelente") elif calificacion >= 70: print(*Bueno") else: print("Necesitas mejorar”)
+
+
+
+ Bucle for:  En Python, el bucle for se utiliza principalmente para iterar sobre secuencias (como listas, tuplas, diccionarios o rangos). Nos permite ejecutar un bloque de código para cada elemento de la secuencia. Por ejemplo, podemos imprimir cada elemento de una lista: 5 También podemos usar for con la función range() para generar secuencias numéricas y repetir acciones un número específico de veces: 5Accesibilidad frutas = ["manzana”, "banana”, “cereza”] for fruta in frutas: print(fruta)
+
+
+ Bucle while:  El bucle while repite un bloque de código mientras una condición específica sea verdadera. Es útil cuando no sabemos de antemano cuántas veces necesitamos repetir la acción. Un ejemplo sencillo sería contar hasta un número determinado: 7 Este bucle imprimirá los números del 1 al 5 y luego terminará, ya que incrementamos el contador en cada iteración y eventualmente la condición contador <= 5 ya no se cumplirá. 6Accesibilidad for i in rango(5):  # Esto repetirá el bloque de código 5 veces print("Python es incredible”) 7Accesibilidad contador = 1 while contador <= 5: print(contador) contador += 1
+
+
+Controlar el flujo dentro de los bucles es fundamental para crear programas que funcionen de manera eficiente y lógica. En Python, las sentencias break y continue son herramientas poderosas que permiten manipular el comportamiento de los bucles for y while de manera precisa. • La sentencia break se utiliza para terminar el bucle actual y proceder con la ejecución del siguiente bloque de código, fuera del bucle.  Es especialmente útil en situaciones donde, tras cumplirse una determinada condición, no es necesario continuar con la iteración restante del bucle.  Por ejemplo, en la búsqueda de un elemento dentro de una lista, una vez encontrado el elemento, break puede terminar el bucle inmediatamente.
+
+
+
+En este ejemplo, se tiene una lista llamada números que contiene una mezcla de números impares y pares: o El bucle for recorre cada elemento de la lista secuencialmente.  o Dentro del bucle, hay una condición if que verifica si el número actual es par, es decir, si el resto de la división del número entre 2 es igual a 0 (número % 2 == 0).  o Cuando se encuentra el primer número par, se imprime un mensaje que indica el número par encontrado y se ejecuta la sentencia break.  o Esta sentencia termina inmediatamente el bucle for, sin importar si quedan elementos por iterar en la lista.  o Por lo tanto, el programa imprimirá el primer número par que encuentre en la lista y luego terminará el bucle. • Por otro lado, continue permite saltar el resto del código dentro del bucle para esa iteración específica y continuar con la siguiente iteración. Esto es útil cuando, bajo ciertas condiciones, partes del bucle deben ser omitidas. Por ejemplo, si estamos iterando sobre una lista y queremos ignorar valores específicos, continue puede usarse para saltar al siguiente elemento sin ejecutar el código restante del bucle para el elemento actual. 8Accesibilidad números = [1, 3, 5, 7, 9, 2, 4, 6, 8, 10] for número in números if número % 2 == 0: # Verifica si el número es par print(“Se encontró un número par: “, número) break # Termina el bucle
+
+
+Para cada número en esta secuencia, el bucle verifica si el número es par utilizando la misma condición que en el ejemplo anterior.  • Si el número es par, la sentencia continue se ejecuta, lo que hace que el bucle salte inmediatamente a la siguiente iteración, omitiendo cualquier código que venga después de continue dentro del bucle para ese número en particular.  • En este caso, eso significa que la línea print(número) no se ejecutará para los números pares, y por lo tanto, solo se imprimirán los números impares del 1 al 10. 9Accesibilidad for número in range(1, 11): if número % 2 == 0: # Verifica si el número es par continue # Salta al siguiente número sin ejecutar las líneas siguientes print(número) # Esto sólo se ejecutará para números impares 11
+
+
+
+Evitar bucles infinitos: Asegúrate de que todos tus bucles tengan una condición de salida clara. En el caso de los bucles while, esto generalmente significa modificar, dentro del bucle, la variable que controla la condición. En los bucles for, asegúrate de que la secuencia que estás iterando no se modifique de una manera que podría hacer que el bucle se ejecute indefinidamente. • Legibilidad y claridad: Utiliza nombres de variables descriptivos que hagan que el propósito de la variable sea claro. Para estructuras de control complejas, considera agregar comentarios que expliquen la lógica, especialmente si la condición o la iteración no son inmediatamente claras. • Uso adecuado de break y continue: Mientras que break y continue pueden ser útiles para controlar el flujo de un bucle, su uso excesivo puede hacer que el código sea difícil de seguir. Trata de usar estas sentencias solo cuando sean claramente la mejor solución para el problema que estás tratando de resolver. • Refactorización de bucles Anidados: Si tienes bucles anidados (un bucle dentro de otro bucle), considera si esta es la forma más eficientede lograr tu objetivo. Los bucles anidados pueden ser menos eficientes y más difíciles de entender. Evalúa si puedes utilizar funciones, comprensiones de lista, o dividir el problema de manera diferente para evitar anidamientos profundos. • Pruebas con diferentes entradas: Asegúrate de probar tus bucles con una variedad de entradas, incluyendo casos límite, para asegurarte de que se comportan como esperas. Esto es especialmente importante para evitar bucles infinitos o lógica defectuosa que puede no ser evidente con una prueba superficial. Al adherirse a estas prácticas, no solo harás que tu código sea más eficiente y menos propenso a errores, sino que también facilitarás su mantenimiento y comprensión por parte de otros desarrolladores o por ti mismo en el futuro. 13
+
+
+3.4. Funciones y programación orientada a objetos
+¿Qué es una función?
+En Python, una función es definida como una secuencia de declaraciones que se agrupan bajo un nombre común. Estas pueden realizar una tarea específica y luego devolver un resultado al código que las invoca. La capacidad de definir y llamar a funciones nos permite descomponer problemas complejos en tareas más manejables, facilitando así el proceso de desarrollo y depuración.
+
+¿Cómo definir una función en Python?
+Para definir una función en Python, utilizamos la palabra clave def, seguida del nombre de la función y paréntesis que pueden incluir parámetros. Los parámetros son valores que se pasan a la función para ser utilizados dentro de su cuerpo.
+
+Ejemplo
+Aquí tienes un ejemplo simple de cómo definir y llamar a una función que imprime un saludo:
+
+def saludar(nombre):
+
+print("Hola, "+ nombre + *!*)
+
+
+
+saludar ("Mundo")
+
+Parámetros y valores de retorno
+Los parámetros y los valores de retorno son componentes esenciales en la definición y uso de funciones en la programación, y Python no es una excepción. Estos conceptos permiten que las funciones sean más flexibles y útiles, facilitando la interacción con el código que las llama.
+
+◄1 2 ►
+Parámetros
+Los parámetros son variables que se definen en la declaración de una función y que la función puede recibir como entrada. Cuando llamamos a una función, podemos pasar argumentos a estos parámetros, lo que permite que la función trabaje con diferentes datos cada vez que se invoca.
+
+Por ejemplo:
+
+def suma(a, b):
+
+return a + b
+
+En este caso, a y b son parámetros de la función suma. Cuando llamamos a suma(5, 3), los números 5 y 3 son argumentos que se pasan a los parámetros a y b, respectivamente.
+
+
+Valores de retorno
+El valor de retorno de una función es el resultado que la función envía de vuelta al código que la invocó. Utilizamos la palabra clave return para especificar el valor que debe ser devuelto.
+
+En el ejemplo anterior, return a + b devuelve el resultado de la suma de a y b.
+
+Podemos capturar este valor de retorno en una variable para su uso posterior, como en resultado = suma(5, 3).
+
+
+
+Programación orientada a objetos (POO)
+Pasemos ahora a la programación orientada a objetos.
+
+La POO es una forma de programación que utiliza "objetos" para representar datos y métodos para procesar esos datos. Los objetos son instancias de "clases", que pueden considerarse como los planos de los objetos. Las clases definen las propiedades y comportamientos de sus objetos a través de "atributos" y "métodos".
+
+¿Cuáles fueron los orígenes de la programación orientada a objetos?
+La POO tiene sus raíces en los años 60, pero no fue hasta la aparición de lenguajes como Smalltalk en los años 70 y C++ en los años 80 cuando comenzó a ganar popularidad. Java, introducido a mediados de los años 90, fue uno de los primeros lenguajes de programación en adoptar la POO como uno de sus pilares fundamentales, lo que contribuyó significativamente a su adopción generalizada.
+
+Elementos clave de la POO
+Ahora, vamos a conocer los elementos clave de la programación orientada a objetos (POO):
+
+◄1 2 3 4 ►
+Clases
+Las clases son los planos o plantillas a partir de los cuales se crean los objetos. Definen las propiedades (atributos) y los comportamientos (métodos) que tendrán los objetos de esa clase.
+
+La clase es un concepto fundamental en la POO, ya que establece la estructura y las capacidades de lo que los objetos creados a partir de ella podrán hacer.
+
+Por ejemplo, en un programa de gestión de biblioteca, podríamos tener una clase "Libro" con atributos como título, autor y género, y métodos para prestar y devolver el libro
+
+
+Objetos
+Un objeto es una instancia de una clase.
+
+Cuando se crea un objeto, se está creando una entidad concreta basada en la estructura definida por su clase. Los objetos contienen datos (a través de atributos) y operaciones (a través de métodos) que pueden realizar con esos datos. En la POO, casi todo es considerado un objeto.
+
+Continuando con nuestro ejemplo, se crean objetos para todos y cada uno de los libros de la biblioteca en base a esa clase.
+
+
+Atributos
+Los atributos son variables que se definen dentro de una clase y representan las propiedades o características de los objetos creados a partir de esa clase. Los atributos mantienen el estado de un objeto, y cada objeto puede tener valores únicos para estos atributos.
+
+En nuestro ejemplo, los atributos son título, autor y género.
+
+
+Métodos
+Los métodos son funciones definidas dentro de una clase que describen los comportamientos o acciones que los objetos pueden realizar.
+
+Los métodos pueden modificar los atributos de un objeto (estado interno) o realizar operaciones que involucren a otros objetos o datos.
+
+En nuestro ejemplo, hay dos métodos prestar y devolver.
+
+
+
+Herencia
+La herencia es un mecanismo que permite que una clase (llamada subclase o clase derivada) herede atributos y métodos de otra clase (llamada superclase o clase base).
+
+La herencia promueve la reutilización de código y establece una relación jerárquica entre clases.
+
+◄
+
+Encapsulamiento
+El encapsulamiento se refiere a la práctica de ocultar los detalles internos de la implementación de una clase y exponer solo aquellas funcionalidades que son seguras y necesarias para el uso externo. Esto se logra mediante el uso de modificadores de acceso que restringen el acceso a los atributos y métodos de la clase.
+
+◄
+
+Abstracción
+La abstracción implica concentrarse en los aspectos esenciales de un concepto, ignorando los detalles menos importantes o irrelevantes. En la POO, las clases proporcionan una forma de abstraer conceptos complejos en entidades manejables.
+
+
+Polimorfismo
+El polimorfismo permite que objetos de diferentes clases sean tratados como instancias de una clase común si comparten la misma interfaz (conjunto de métodos públicos). Esto permite que el mismo método u operación se comporte de manera diferente según el objeto que lo invoque.
+
+◄
+La POO contribuye significativamente a la organización del código, especialmente en proyectos grandes y complejos, al permitir la encapsulación de datos, la reutilización de código a través de la herencia y la implementación de polimorfismo. Este enfoque no solo mejora la legibilidad y mantenibilidad del código, sino que también facilita el trabajo en equipo y la escalabilidad de los proyectos de software.
+
+
+ara definir una función en Python, utilizamos la palabra clave def, seguida del nombre de la función y paréntesis que pueden incluir parámetros. Los parámetros son valores que se pasan a la función para ser utilizados dentro de su cuerpo. Aquí tienes un ejemplo simple de cómo definir y llamar a una función que imprime un saludo: 1 En este ejemplo, saludar es el nombre de la función y nombre es el parámetro que recibe. Tras los dos puntos, la función imprime un saludo personalizado utilizando el valor del parámetro. Luego, llamamos a la función saludar con el argumento “Mundo”, lo que resulta en la impresión de “Hola, ¡Mundo!". 1Accesibilidad def saludar(nombre): print("Hola, "+ nombre + *!*) saludar ("Mundo")
+
+
+
+Parámetros Los parámetros son variables que se definen en la declaración de una función y que la función puede recibir como entrada. Cuando llamamos a una función, podemos pasar argumentos a estos parámetros, lo que permite que la función trabaje con diferentes datos cada vez que se invoca.  Por ejemplo: 2 2Accesibilidad def suma(a, b): return a + b
+
+
+
+En este caso, a y b son parámetros de la función suma. Cuando llamamos a suma(5, 3), los números 5 y 3 son argumentos que se pasan a los parámetros a y b, respectivamente. Valores de retorno El valor de retorno de una función es el resultado que la función envía de vuelta al código que la invocó. Utilizamos la palabra clave return para especificar el valor que debe ser devuelto.  En el ejemplo anterior, return a + b devuelve el resultado de la suma de a y b.  Podemos capturar este valor de retorno en una variable para su uso posterior, como en resultado = suma(5, 3).
+
+
+
+ython viene equipado con un amplio conjunto de funciones incorporadas que están disponibles para que las uses sin necesidad de definirlas tú mismo. Estas funciones proporcionan funcionalidades esenciales y comúnmente necesarias, lo que te permite realizar diversas tareas de programación de manera eficiente. En este módulo, exploraremos algunas de estas funciones incorporadas que son ampliamente utilizadas en la programación Python. Comprender cómo y cuándo usar estas funciones puede mejorar significativamente la eficiencia y la claridad de tu código. • print():  Probablemente la función incorporada más conocida, print() se utiliza para mostrar mensajes y valores en la consola. Es fundamental para la depuración y para proporcionar retroalimentación al usuario. 3 3Accesibilidad print(“Hola, mundo!”)
+
+
+en():  Esta función devuelve la longitud (el número de elementos) de un objeto. Puede ser aplicada a listas, cadenas de texto, tuplas, y otros tipos de colecciones. 4 • type():  Devuelve el tipo del objeto que le pasas como argumento. Es útil para la introspección y la depuración. 5 • input():  Recoge una cadena de texto escrita por el usuario en la consola. Es útil para interactuar con el usuario. 6 4Accesibilidad mi_lista = [1, 2, 3, 4] print(len(mi_lista)) # Salida: 4 5Accesibilidad print(type(42)) # Salida: <class “int”> 6Accesibilidad nombre = input("Introduce tu nombre. “) print (“Hola, “ + nombre) range():  Genera una secuencia de números y es comúnmente usada en bucles for para iterar sobre secuencias de números. 7 Entender y utilizar estas y otras funciones incorporadas de Python te permitirá escribir programas más expresivos y eficientes. A medida que avances en tu aprendizaje de Python, te encontrarás con muchas más funciones incorporadas que resolverán problemas comunes y te ayudarán a escribir código más limpio y efectivo. 7Accesibilidad for i in range(5): print(i) # imprime los números del 0 al 4
+
+
+
+efinición de clases Para definir una clase en Python, se utiliza la palabra clave class, seguida del nombre de la clase y dos puntos. Dentro de la clase, se pueden definir atributos (variables) y métodos (funciones). La sintaxis básica es la siguiente: 8 8Accesibilidad class NombreDeLaClase: # Atributos de la clase atributo1 = valor1 atributo2 = valor2 # Método inicializador def _ _init_ _(self, parametro1, parametro2): self.atributo1 = parametro1 self.atributo2 = paramotro2 # Otros métodos def metodo1(self): # Código del método
+
+
+A continuación, la explicamos línea por línea: • Declaración de la clase:  La declaración comienza con la palabra clave class seguida del nombre de la clase, que debe comenzar con una letra mayúscula por convención.  La declaración termina con “:” 9 Tras los dos puntos se detallan los atributos que debe tener la clase: 10 • Constructor de la clase:  El constructor de clase en Python, definido por el método especial __init__, sirve para inicializar (es decir, especificar un estado inicial) para los objetos creados a partir de la clase. Es decir, define cómo se deben inicializar los objetos que se crean a partir de esa clase, estableciendo así una "arquitectura" o estructura inicial para esos objetos. Esta arquitectura incluye qué datos (atributos) deben tener los objetos cuando se crean y cómo se deben establecer esos datos. o Dentro del constructor, se definen los atributos de instancia, que son los atributos asociados a cada instancia de la clase. Los atributos se asignan usando self.nombre_atributo.  9Accesibilidad class NombreDeLaClase: 10 Accesibilidad class NombreDeLaClase: # Atributos de la clase atributo1 = valor1 atributo2 = valor2
+
+
+Métodos de instancia: Además del constructor, puedes definir otros métodos que pertenecen a la clase. Estos métodos también toman self como el primer parámetro. Son opcionales. 13 11 Accesibilidad # Método inicializador def _ _init_ _(self, parametro1, parametro2): self.atributo1 = parametro1 self.atributo2 = paramotro2 12 Accesibilidad class Coche: def _ _init_ _(self, marca, modelo, año): self.marca = marca self.modelo = modelo self.año 13 Accesibilidad # Otros métodos def metodo1(self): # Código del método
+
+
+Usar clases Cuando hablamos de "usar una clase" en Python, nos referimos al proceso de interactuar con instancias creadas a partir de esa clase. Una clase actúa como un plano o plantilla que define las propiedades (atributos) y comportamientos (métodos) que los objetos creados a partir de ella tendrán.  Usar una clase, por lo tanto, implica dos pasos principales: la instanciación de objetos y la interacción con esos objetos. Definición/Instanciación de objetos La instanciación es el proceso de crear un objeto único a partir de una clase. Este objeto es una instancia de la clase y tiene acceso a todas las propiedades y métodos definidos en ella. Por tanto, y para crear un objeto en Python, primero se define una clase que especifica los atributos y métodos del objeto. Luego, se crea una instancia de esa clase, que es el objeto propiamente dicho.  La creación de un objeto se realiza llamando al nombre de la clase seguido de paréntesis. Dentro del paréntesis se incluyen los valores que van a adoptar los atributos de la clase para ese concreto objeto.
+
+
+
+Interactuar con objetos Una vez que tienes una instancia de una clase, puedes usar sus atributos y métodos para realizar acciones específicas. • Acceder a atributos: Puedes leer o modificar los valores de los atributos del objeto. 15 14 Accesibilidad class Coche: def _ _init_ _(self, marca, modelo, año): self.marca = marca self.modelo = modelo self.año = año # Creación de un objeto de la clase Coche mi_coche = Coche("Toyota”, "Corolla", 2020) 15 Accesibilidad # Accediendo al atributo “nombre” del objeto “persona1” print (persona1.nombre) #Salida: Alice #Modificando el atributo “Edad” personal.edad = 35
+
+
+ Importancia de usar clases: Usar clases y objetos permite estructurar tu código de una manera más organizada y modular. Facilita la representación de conceptos del mundo real dentro de tu programa y hace que el código sea más reutilizable y fácil de mantener.  16 Accesibilidad class Persona: def _ _init_ _(self, nombre, edad): self.nombre = nombre self.edad = edad def saludo(self): print(f"Hola, mi nombre es (self.nombre) y tengo (self.edad) años.") # Llamando al método “saludo” del objeto “persona1” persona1.saludo() # Salida: Hola, mi nombre es Alice y tengo 35 años
+
+
+Atributos: Los atributos son variables que pertenecen a una clase. Se utilizan para almacenar información sobre el estado de un objeto.  En Python, los atributos se definen dentro del método constructor __init__ y se accede a ellos utilizando la notación de punto. 21 • Atributos de instancia: Son atributos cuyos valores son específicos para cada instancia de una clase. Se incluyen entre paréntesis del constructor de clase. 17 Los atributos de instancia pueden tener valores distintos para cada objeto creado a partir de una clase, ya que están asociados específicamente con esa instancia particular. Por ejemplo, si tienes una clase Coche, el color o la marca podrían ser atributos de instancia, ya que cada coche (objeto) podría tener un color o marca diferente. 17 Accesibilidad class Coche: def _ _nit_ _(self, color, marca): self.color = color # Atributo de instancia self.marca = marca # Atributo de instancia mi_coche = Coche("Rojo”, “Toyota”) print(mi_coche.color) #Accediendo al atributo color
+
+
+Los atributos de clase, por otro lado, son compartidos por todas las instancias de la clase.  Los atributos de clase son compartidos por todas las instancias de una clase, lo que significa que su valor es el mismo para todos los objetos creados a partir de esa clase. Por lo tanto, cualquier cambio hecho a un atributo de clase se reflejará en todas las instancias, ya que todas comparten el mismo valor de ese atributo.  Esto los hace útiles para representar propiedades que deben ser comunes a todos los objetos de la clase, como constantes o configuraciones globales que no varían de un objeto a otro. 18 Accesibilidad class Coche: ruedas = 4 # Atributos de clase def  _ _init_ _ (self, color, marca): self.color = color self.marca = marca print(Coche.ruedas) # Accediento al atributo de clase ruedas
+
+
+ Métodos de instancia: Operan sobre una instancia de la clase y tienen acceso a los atributos de esa instancia a través de self. 19 Este código: o define una clase Coche con atributos color y marca, y un método mostrar_info para imprimir la información del coche.  o luego crea una instancia de Coche con el color "Azul" y la marca "Ford"  o luego llama al método mostrar_info de esa instancia para mostrar sus detalles. 19 Accesibilidad class Coches: def  _ _init_ _(self, color, marca): self.color = color self.marca = marca def mostrar_info(self): print(f"Coche (self.marca) de color (self.color)") mi_coche = Coche("Azul", "Fozd") mi_coche.mostrar_info() # Llamando al método isntancia
+
+
+ Métodos de clase: Pertenecen a la clase en su conjunto y tienen acceso a los atributos de clase. Se definen con el decorador @classmethod y toman cls como primer parámetro. 20 Este código: o define un atributo de clase ruedas en la clase Coche para representar una característica común de todos los coches.  o luego define un método de clase cantidad_ruedas para imprimir la cantidad de ruedas que tiene un coche.  o Finalmente, el método de clase se llama usando el nombre de la clase, sin necesidad de instanciar un objeto 20 Accesibilidad class Coche: ruedas = 4 @classmethod def cantidad_ruedas(cls): print(f”Un coche tiene {cls.ruedas} ruedas.”) Coche.cantidad_ruedas() # Llamando al método del clase
+
+
+ Métodos estáticos: No operan sobre la instancia ni la clase. Son útiles para organizar funciones de utilidad que no necesitan acceder a los atributos de la clase o la instancia. Se definen con el decorador @staticmethod. 21 Este código demuestra cómo se puede definir y llamar a un método estático en una clase en Python. El método estático es_vehiculo es una función que se asocia con la clase Coche pero que no necesita acceder a ningún atributo de la clase o de una instancia de la clase para realizar su tarea. Un método estático se puede usar cuando la funcionalidad del método es independiente de los estados o los datos de la clase y sus instancias. Por ejemplo, imagina que tienes una clase Calculadora que realiza varias operaciones matemáticas. Puedes tener un método estático que verifique si un número es par, ya que esta es una operación general que no depende de los estados específicos de una instancia de Calculadora. 21 Accesibilidad class Coche: @staticmethod def es_vehiculo(): print(“Si, es un vehículo”) Coche.es_vehiculo()  # Llamando al método estático
+
+
+
+Importancia de métodos y atributos: Los métodos y atributos son fundamentales para definir las propiedades y el comportamiento de las clases y sus objetos. Facilitan la encapsulación, permitiendo que los detalles de implementación de una clase se mantengan ocultos, mientras se expone una interfaz pública clara. Esto hace que el código sea más modular, fácil de leer y mantener.
+
+
+¿Qué ventajas tiene Flask?
+Flask es uno de los frameworks de desarrollo web más accesibles y amigables para principiantes, especialmente aquellos que ya tienen conocimientos básicos de Python. Es fácil de usar y eficiente para crear aplicaciones web rápidamente.
+
+Veamos algunas características que convierten a Flask en una opción ideal para aquellos que están comenzando en el campo del desarrollo web.
+
+Minimalismo
+Flask se describe a sí mismo como un micro-framework. Esto significa que viene con lo esencial para crear una aplicación web básica, sin añadir una sobrecarga de funcionalidades. Esta simplicidad ayuda a evitar la sensación de abrumo que pueden provocar otros frameworks más complejos.
+
+
+Flexibilidad
+A pesar de su simplicidad, Flask es extremadamente flexible. Puedes empezar con una aplicación simple y expandirla según tus necesidades, integrando extensiones para añadir funcionalidades, como bases de datos, formularios web, autenticación de usuarios y mucho más. Esta flexibilidad te permite aprender y crecer a tu propio ritmo.
+
+Documentación clara y comunidad de apoyo
+Flask cuenta con una documentación bien estructurada y fácil de seguir. Además, tiene una comunidad activa y acogedora dispuesta a ayudar a resolver dudas, lo que hace que el proceso de aprendizaje sea más ameno y menos intimidante.
+
+Desarrollo rápido
+Con Flask, puedes ver resultados inmediatos. Es posible tener una aplicación básica corriendo en muy poco tiempo, lo que proporciona una gratificación instantánea y motiva a seguir aprendiendo.
+
+
+Enfoque en la enseñanza de conceptos web fundamentales
+Al utilizar Flask, inevitablemente aprenderás sobre aspectos fundamentales del desarrollo web, como las solicitudes HTTP, las respuestas, las cookies, las sesiones y el enrutamiento URL. Esta comprensión básica es crucial para cualquier desarrollador web y te será útil, independientemente del framework o tecnología que elijas en el futuro.
+
+Primeros pasos en Flask
+¡Vamos a empezar! Crea un archivo Python (por ejemplo, app.py) y escribe el siguiente código:
+
+from flask import Flask
+
+
+
+app = Flask(_ _name_ _)
+
+
+
+@app.route(“/")
+
+def hello_world():
+
+return “iHola, mundo!"
+
+
+
+if _ _name_ _ == “_ _main_ _”:
+
+app.run()
+
+
+
+Este es un ejemplo básico de una aplicación Flask que define una sola ruta ("/") que devuelve "¡Hola, mundo!" cuando se accede.
+
+Veamos el código línea a línea:
+
+
+from flask import Flask
+Esta línea importa la clase Flask del paquete Flask.
+app = Flask(name)
+Aquí creamos una instancia de la clase Flask y la asignamos a la variable app. El parámetro __name__ es un valor especial en Python que representa el nombre del módulo en el que se encuentra el código. Flask utiliza esto para determinar la ubicación de los recursos estáticos, como archivos CSS o imágenes.
+
+@app.route('/')
+Esta línea crea una ruta en nuestra aplicación Flask. Cuando alguien accede a la URL de la raíz de nuestra aplicación (es decir, http://127.0.0.1:5000/), Flask ejecutará la función decorada (hello_world) y devolverá lo que esa función devuelve.
+def hello_world()
+Esta es la definición de la función hello_world. En este caso, es una función simple que devuelve la cadena de texto "¡Hola, mundo!".
+if name == 'main'
+Esta condición comprueba si el script está siendo ejecutado directamente por Python (es decir, no está siendo importado por otro módulo). Esto es comúnmente utilizado en Python para permitir que un script sea ejecutado directamente o importado como un módulo en otro script.
+app.run()
+Esta línea inicia el servidor web integrado de Flask. Cuando ejecutamos nuestro script, Flask comenzará a escuchar las solicitudes entrantes en el puerto 5000 por defecto. Podremos acceder a nuestra aplicación Flask en http://127.0.0.1:5000/ en nuestro navegador web local.
+
+Una vez hemos creado el archivo hay que ejecutarlo. Para hacerlo, guarda el archivo app.py y ejecuta tu aplicación FlasK escribiendo este código:
+
+python app.py
+
+Esto iniciará el servidor de desarrollo de Flask y podrás acceder a tu aplicación en http://127.0.0.1:5000/ en tu navegador web.
+
+
+
+Primeros pasos con Django
+Una vez que Django esté instalado, sigue estos pasos.
+
+Crear nuevo proyecto
+Primero, crea un nuevo proyecto con el siguiente comando:
+
+django-admin startproject nombre_proyecto
+
+Esto creará una estructura de directorios para tu proyecto Django con archivos y configuraciones iniciales.
+
+
+Ejecutar el servidor de desarrollo
+El siguiente paso será ejecutar el servidor de desarrollo. ¿Cómo hacerlo? Navega hasta el directorio del proyecto que acabas de crear y ejecuta el servidor de desarrollo de Django con el siguiente comando:
+
+python manage.py runserver
+
+Esto iniciará un servidor web de desarrollo incorporado en Django que te permitirá ver tu proyecto en tu navegador.
+
+Django crea automáticamente una aplicación de ejemplo dentro de tu proyecto. Puedes explorar esta aplicación y su código para entender cómo funciona.
+
+A medida que te familiarices con este framework, puedes comenzar a crear tus propias aplicaciones dentro de tu proyecto. Puedes generar una nueva aplicación con el siguiente comando:
+
+python manage.py startapp nombre_aplicacion
+
+¡Ya está! Todo preparado. Recuerda consultar la documentación oficial de Django para obtener más información y recursos útiles.
+
+Flask, conocido por su simplicidad y minimalismo, es ideal para proyectos que buscan flexibilidad y un control más fino sobre los componentes.  • Por otro lado, Django, con su filosofía "baterías incluidas", ofrece un enfoque más estructurado y es excepcionalmente adecuado para proyectos más grandes y complejos.
+
+¿Qué se puede hacer con Flask? Con Flask, puedes construir una amplia variedad de aplicaciones web, desde simples sitios estáticos hasta aplicaciones más complejas y dinámicas. Algunas de las cosas que puedes hacer con Flask incluyen: • Sitios web estáticos: Puedes utilizar Flask para crear sitios web estáticos, que muestran contenido fijo al usuario y no requieren interacción con una base de datos u otros servicios. Estos sitios son útiles para mostrar información básica sobre una empresa, un proyecto personal o cualquier otro tema. • Aplicaciones web dinámicas: Flask te permite construir aplicaciones web dinámicas que pueden responder a las acciones del usuario, 5 procesar formularios, interactuar con bases de datos y mostrar contenido personalizado. Estas aplicaciones pueden ser desde blogs y foros hasta sistemas de gestión de contenido y aplicaciones de comercio electrónico. • APIs RESTful: Flask es una opción popular para construir APIs RESTful, que permiten a las aplicaciones comunicarse entre sí de manera eficiente a través de la web. Puedes usar Flask para crear una API que proporcione acceso a datos y funcionalidades de tu aplicación a otras aplicaciones o servicios. • Aplicaciones CRUD: CRUD significa Crear, Leer, Actualizar y Borrar, y son operaciones comunes en muchas aplicaciones web. Con Flask, puedes construir aplicaciones que permitan a los usuarios realizar estas operaciones en datos almacenados en una base de datos, como usuarios, publicaciones de blog, productos, etc. • Aplicaciones de chat en tiempo real: Flask se puede combinar con tecnologías como Socket.IO para crear aplicaciones de chat en tiempo real, donde los usuarios pueden comunicarse entre sí sin necesidad de recargar la página. • Aplicaciones de Internet de las Cosas (IoT): Flask también se puede utilizar para construir aplicaciones que interactúen con dispositivos IoT, como sensores, actuadores y otros dispositivos conectados a Internet. Puedes crear interfaces web para controlar y monitorear estos dispositivos de manera remota. En resumen, con Flask, puedes desarrollar una amplia gama de aplicaciones web, desde sitios web simples hasta aplicaciones complejas con funcionalidades avanzadas, todo ello con un enfoque minimalista y amigable para principiantes. ¿Qué se necesita para trabajar con Flask? Para trabajar con Flask, necesitas tener instalado Python en tu sistema y luego instalar el framework Flask. Aquí hay una descripción general de lo que necesitas: • Python: Flask es un framework web escrito en Python, por lo que necesitas tener Python instalado en tu sistema. Puedes descargar e instalar Python desde el sitio web oficial de Python (https://www.python.org/).
+
+
+• Pip: Pip es el administrador de paquetes de Python y se utiliza para instalar y administrar bibliotecas y herramientas adicionales. Generalmente, se instala automáticamente cuando instalas Python, pero si no lo tienes, puedes instalarlo manualmente. • Un editor de texto o IDE: Necesitarás un editor de texto o un entorno de desarrollo integrado (IDE) para escribir y editar tu código Flask. Puedes usar cualquier editor de texto que prefieras, como Sublime Text, Visual Studio Code, Atom, o puedes optar por un IDE como PyCharm. Una vez que tengas Python instalado y configurado en tu sistema, y tengas acceso a un editor de texto o IDE, puedes instalar Flask y empezar a desarrollar aplicaciones web con él. Pasos para instalar Flask Flask se puede instalar fácilmente utilizando pip, el administrador de paquetes de Python. En la misma ventana de terminal o símbolo del sistema, escribe el siguiente comando: 1 Esto descargará e instalará Flask y todas sus dependencias en tu sistema. Una vez que la instalación se complete, puedes verificar que Flask se haya instalado correctamente escribiendo: 2 Esto debería mostrar la versión de Flask que se ha instalado. ¡Con estos pasos, has instalado con éxito Flask en tu sistema y estás listo para comenzar a desarrollar aplicaciones web con Python! 1Accesibilidad pip install Flask 2Accesibilidad f lask --version 7 Primeros pasos en Flask Crea un archivo Python (por ejemplo, app.py) y escribe el siguiente código: 3 Este es un ejemplo básico de una aplicación Flask que define una sola ruta ("/") que devuelve "¡Hola, mundo!" cuando se accede. A continuación, te explico el código línea a línea: • from flask import Flask:  Esta línea importa la clase Flask del paquete Flask.  • app = Flask(name):  Aquí creamos una instancia de la clase Flask y la asignamos a la variable app. El parámetro __name__ es un valor especial en Python que representa el nombre del módulo en el que se encuentra el código.  Flask utiliza esto para determinar la ubicación de los recursos estáticos, como archivos CSS o imágenes. 3Accesibilidad from flask import Flask app = Flask(_ _name_ _) @app.route('/') def hello_world(): return 'iHola, mundo!' if _ _name_ _ == '_ _main_ _': app.run() 8 • @app.route('/')  Esta línea crea una ruta en nuestra aplicación Flask.  Cuando alguien accede a la URL de la raíz de nuestra aplicación (es decir, http://127.0.0.1:5000/), Flask ejecutará la función decorada (hello_world) y devolverá lo que esa función devuelve. • def hello_world():  Esta es la definición de la función hello_world. En este caso, es una función simple que devuelve la cadena de texto "¡Hola, mundo!". • if name == 'main':  Esta condición comprueba si el script está siendo ejecutado directamente por Python (es decir, no está siendo importado por otro módulo). Esto es comúnmente utilizado en Python para permitir que un script sea ejecutado directamente o importado como un módulo en otro script. • app.run():  Esta línea inicia el servidor web integrado de Flask. Cuando ejecutamos nuestro script, Flask comenzará a escuchar las solicitudes entrantes en el puerto 5000 por defecto. Podremos acceder a nuestra aplicación Flask en http://127.0.0.1:5000/ en nuestro navegador web local. Una vez hemos creado el archivo hay que ejecutarlo. Guarda el archivo app.py y ejecuta tu aplicación FlasK escribiendo este código: 4 Esto iniciará el servidor de desarrollo de Flask y podrás acceder a tu aplicación en http://127.0.0.1:5000/ en tu navegador web. 4Accesibilidad python app.py
+
+¿Qué se puede hacer con Django? Con Django, se puede desarrollar una amplia variedad de aplicaciones web, desde sitios web simples hasta proyectos más complejos y escalables. Algunas de las cosas que se pueden hacer con Django incluyen: • Desarrollo de Aplicaciones Web Complejas: Django proporciona una estructura sólida y escalable para construir aplicaciones web complejas, como redes sociales, sistemas de gestión de contenido (CMS), plataformas de comercio electrónico, entre otros. • Sistemas de Administración de Contenido (CMS): Django ofrece herramientas integradas para la creación de sistemas de gestión de contenido robustos y personalizables, lo que permite a los desarrolladores construir sitios web con funcionalidades de administración de contenido sofisticadas. • Desarrollo Rápido de Prototipos: Gracias a su enfoque en la productividad, Django permite a los desarrolladores crear prototipos de aplicaciones web rápidamente, lo que es ideal para proyectos que requieren una entrega rápida y ciclos de desarrollo ágiles. • APIs Web: Django facilita la creación de APIs web potentes y seguras, lo que permite la integración con otras aplicaciones y servicios web. • Aplicaciones Empresariales: Con su enfoque en la seguridad, escalabilidad y mantenibilidad, Django es una opción popular para el desarrollo de aplicaciones empresariales, incluyendo sistemas de gestión empresarial (ERP), sistemas de recursos humanos, sistemas de seguimiento de proyectos, entre otros. En resumen, Django es una herramienta versátil que ofrece un conjunto completo de características para el desarrollo de una amplia gama de aplicaciones web, desde simples hasta complejas, lo que lo convierte en una opción popular entre los desarrolladores web. ¿Qué se necesita para trabajar con Django? Para trabajar con Django, necesitarás lo siguiente: • Python: Django es un framework web escrito en Python, por lo que necesitarás tener Python instalado en tu sistema. Se recomienda usar la última versión estable de Python para garantizar la compatibilidad con las últimas características de Django. 14 • Entorno Virtual (opcional pero recomendado): Se recomienda crear un entorno virtual para cada proyecto de Django. Los entornos virtuales son entornos de Python independientes que te permiten instalar y administrar las dependencias de tu proyecto de forma aislada del sistema global de Python. Puedes crear un entorno virtual utilizando la herramienta virtualenv o venv que viene incluida con Python. • Instalación de Django: Una vez que tienes Python configurado, puedes instalar Django utilizando el gestor de paquetes pip, que es la forma estándar de instalar paquetes de Python. Puedes instalar Django ejecutando el siguiente comando en tu terminal o símbolo del sistema: 5 Esto instalará la última versión estable de Django y todas las dependencias necesarias. • Editor de Código: Necesitarás un editor de código o un entorno de desarrollo integrado (IDE) para escribir y gestionar tu código Django. Algunas opciones populares incluyen Visual Studio Code, PyCharm, Sublime Text y Atom, entre otros. Con estos elementos en su lugar, estarás listo para empezar a trabajar con Django y desarrollar aplicaciones web potentes y escalables. Primeros pasos con Django Una vez que Django esté instalado, puedes crear un nuevo proyecto Django con el siguiente comando: 6 5Accesibilidad pip install django 6Accesibilidad django-admin startproject nombre_proyecto 15 Esto creará una estructura de directorios para tu proyecto Django con archivos y configuraciones iniciales. El siguiente paso será ejecutar el Servidor de Desarrollo: Navega hasta el directorio del proyecto que acabas de crear y ejecuta el servidor de desarrollo de Django con el siguiente comando: 7 Esto iniciará un servidor web de desarrollo incorporado en Django que te permitirá ver tu proyecto en tu navegador. Django crea automáticamente una aplicación de ejemplo dentro de tu proyecto. Puedes explorar esta aplicación y su código para entender cómo funciona Django. A medida que te familiarices con Django, puedes comenzar a crear tus propias aplicaciones dentro de tu proyecto. Puedes generar una nueva aplicación con el siguiente comando: 8 Esto creará una nueva aplicación dentro de tu proyecto con su propia estructura de directorios y archivos. Con estos pasos, estarás listo para empezar a desarrollar con Django y construir aplicaciones web potentes y escalables. Recuerda consultar la documentación oficial de Django para obtener más información y recursos útiles.  7Accesibilidad python manage.py runserver 8Accesibilidad python manage.py startapp nombre_aplicacion 16 Flask vs. Django En este módulo, exploraremos una comparación entre Flask y Django. Ambos tienen sus propias ventajas y se adaptan a diferentes tipos de proyectos. Comprender las diferencias entre Flask y Django te ayudará a tomar decisiones informadas sobre qué framework utilizar en tus proyectos web. Comparación entre Flask y Django: • Tamaño y Complejidad: o Flask: Es un microframework que proporciona una base mínima para construir aplicaciones web. Es extremadamente flexible y permite una mayor libertad al desarrollador para elegir las herramientas y bibliotecas que desea usar. o Django: Es un framework de alto nivel que sigue el principio de "baterías incluidas", lo que significa que proporciona un conjunto completo de características para el desarrollo web. Está diseñado para manejar aplicaciones web complejas y de gran escala desde el principio. • Facilidad de Uso y Curva de Aprendizaje: o Flask: Es más simple y fácil de aprender para los principiantes debido a su naturaleza minimalista. Tiene una curva de aprendizaje más suave y es ideal para proyectos pequeños o medianos. o Django: Tiene una curva de aprendizaje más pronunciada debido a su complejidad y a la cantidad de características que ofrece. Sin embargo, una vez que te familiarices con Django, puede acelerar el desarrollo de aplicaciones complejas. 17 • Flexibilidad vs. Convención sobre Configuración: o Flask: Ofrece una mayor flexibilidad y libertad al desarrollador para tomar decisiones sobre la estructura y el diseño de la aplicación. No impone una estructura específica de proyecto y permite utilizar diferentes herramientas y enfoques según las necesidades del proyecto. o Django: Sigue el principio de "convención sobre configuración", lo que significa que proporciona una estructura de proyecto predefinida y establece ciertas convenciones que los desarrolladores deben seguir. Esto puede ser beneficioso para proyectos grandes con equipos de desarrollo múltiples, ya que promueve la coherencia y la legibilidad del código. • Escalabilidad y Desempeño: o Flask: Al ser más ligero y menos opinionado, Flask puede ser más rápido y eficiente en proyectos más pequeños o cuando se requiere un control total sobre el rendimiento. o Django: Está optimizado para la escalabilidad y el rendimiento en aplicaciones web grandes y complejas. Proporciona características integradas como el sistema de caché, la administración de la base de datos y la gestión de usuarios, que pueden mejorar el rendimiento y la escalabilidad de la aplicación. En resumen, la elección entre Flask y Django depende de las necesidades y requisitos específicos de tu proyecto. Flask es ideal para proyectos más pequeños o cuando se requiere una mayor flexibilidad, mientras que Django es más adecuado para aplicaciones web complejas que requieren una estructura y características integradas. 18
